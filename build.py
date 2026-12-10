@@ -22,6 +22,9 @@ STYLE_URL = versioned_asset('style.css')
 SCRIPT_URL = versioned_asset('site.js')
 ORIGINAL = 'https://smolensk.vet-centre.ru'
 BOOK_URL = ORIGINAL + '/contacts/#zapis'
+BOOKING_PATH = '/booking/'
+LOGIN_PATH = '/login/'
+DOCUMENTS_PATH = '/documents/'
 BRAND = 'Ветеринарный центр доктора Базылевского'
 SECTIONS = {
     '/services/': 'Услуги', '/price/': 'Цены', '/team/': 'Врачи',
@@ -67,6 +70,7 @@ ICONS = {
     'phone': '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.7 19.7 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.7 19.7 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 2.8a2 2 0 0 1-.5 2.1L7.9 9.9a16 16 0 0 0 6.1 6.2l1.3-1.3a2 2 0 0 1 2.1-.5l2.9.6a2 2 0 0 1 1.7 2Z"/>',
     'calendar': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-12 5 2 2 4-4"/>',
     'search': '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/>',
+    'user': '<circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1"/>',
     'close': '<path d="m6 6 12 12M6 18 18 6"/>',
     'chevron': '<path d="m9 18 6-6-6-6"/>',
     'down': '<path d="m6 9 6 6 6-6"/>',
@@ -96,7 +100,7 @@ def button(label, href, style='primary', glyph='', extra=''):
     return f'<a class="button button--{style}" href="{escape(href)}" {extra}>{graphic}{escape(label)}</a>'
 
 def book(style='primary', label='Записаться на приём'):
-    return button(label, BOOK_URL, style, 'calendar', 'data-book')
+    return button(label, BOOKING_PATH, style, 'calendar', 'data-book')
 
 def brand(show_location=True):
     location = '<small>Смоленск и Новосельцы</small>' if show_location else ''
@@ -118,13 +122,15 @@ def messenger_links():
       <a class="icon-button messenger-link messenger-link--telegram" href="https://t.me/{phone}" aria-label="Telegram" title="Telegram" target="_blank" rel="noopener"><span class="messenger-mark" aria-hidden="true"></span></a>
     </div>'''
 
-def header():
+def header(current):
+    login_state = ' aria-current="page"' if current == LOGIN_PATH else ''
     return f'''
 <a class="skip" href="#main">Перейти к содержанию</a>
 <header class="header"><div class="wrap header__inner">
     {brand(show_location=False)}
     <div class="header__actions">
       <a class="icon-button header-search" href="/search/" aria-label="Поиск по сайту" data-search-open>{icon('search')}</a>
+      <a class="icon-button header-login" href="{LOGIN_PATH}" aria-label="Вход в личный кабинет"{login_state}>{icon('user')}</a>
       <button class="icon-button menu-button" type="button" aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" aria-label="Меню" data-menu-open><span class="menu-glyph" aria-hidden="true"></span><span class="menu-button__label">Меню</span></button>
     </div>
 </div></header>'''
@@ -150,7 +156,14 @@ def footer():
     <nav aria-label="Разделы сайта">{nav('', ('/services/', '/price/', '/team/', '/about-us/'))}</nav>
     <nav aria-label="Информация">{nav('', ('/stock/', '/news/', '/otzyvy/', '/contacts/'))}</nav>
     <div class="footer__contacts"><a href="tel:+79203000400"><small>Смоленск · круглосуточно</small><strong>+7 (920) 300-04-00</strong></a><a href="tel:+79203012200"><small>Новосельцы · 10:00–19:00</small><strong>+7 (920) 301-22-00</strong></a>{messenger_links()}</div>
-</div><div class="wrap footer__legal"><span>© 2026, ООО «ВетЭксперт»</span><a href="{ORIGINAL}/policy/">Политика конфиденциальности</a><a href="{ORIGINAL}/agreement/">Пользовательское соглашение</a></div></footer>'''
+</div><div class="wrap footer__legal"><span>© 2026, ООО «ВетЭксперт»</span><a href="{DOCUMENTS_PATH}">Документы клиники</a></div></footer>'''
+
+def booking_phones():
+    links = ''.join(
+        f'<a href="tel:{phone}"><span><strong>{name}</strong><small>{hours}</small></span><span>{display} {icon("phone")}</span></a>'
+        for name, _, hours, display, phone in BRANCHES.values()
+    )
+    return f'<div class="booking-branches">{links}</div>'
 
 def dialog():
     _, _, _, display_phone, phone = BRANCHES['smolensk']
@@ -158,7 +171,7 @@ def dialog():
 <dialog id="booking" class="dialog" aria-labelledby="booking-title"><div class="dialog__body">
   <button class="icon-button dialog__close" type="button" aria-label="Закрыть">{icon('close')}</button>
   <h2 id="booking-title">Запись на приём</h2><p>Позвоните в нужный филиал или оставьте заявку на обратный звонок.</p>
-  <div class="booking-branches">{''.join(f'<a href="tel:{phone}"><span><strong>{name}</strong><small>{hours}</small></span><span>{display} {icon("phone")}</span></a>' for name, _, hours, display, phone in BRANCHES.values())}</div>
+  {booking_phones()}
   {button('Оставить заявку на сайте клиники', BOOK_URL, 'primary', 'calendar')}
 </div></dialog>
 <dialog id="search-dialog" class="dialog" aria-labelledby="search-title"><div class="dialog__body">
@@ -190,7 +203,7 @@ def layout(title, current, description, content, home=False):
 <title>{escape(display)}</title><link rel="icon" href="/assets/brand.png">
 <link rel="preload" href="/assets/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{STYLE_URL}"><script src="{SCRIPT_URL}" defer></script>
-</head><body>{header()}
+</head><body>{header(current)}
 <main id="main">{content}</main>{footer()}{menu_drawer(current)}{dialog()}
 </body></html>'''
 
@@ -262,10 +275,13 @@ def service_icon(glyph):
 def service_card(title, href, glyph, description=''):
     return f'<a class="service-card" href="{href}">{service_icon(glyph)}<span><strong>{escape(title)}</strong>{f"<small>{escape(description)}</small>" if description else ""}</span><span class="service-chevron">{icon("chevron")}</span></a>'
 
+def doctor_anchor(item):
+    return 'doctor-' + item['url'].strip('/').rsplit('/', 1)[-1]
+
 def doctor_card(item):
     branch = BRANCHES[item['branch']][0] if item['branch'] in BRANCHES else ''
     labels = f'<small class="doctor-branch">{branch}</small>' if branch else ''
-    return f'''<article class="doctor-card" data-match="{escape(branch)}">
+    return f'''<article class="doctor-card" id="{escape(doctor_anchor(item))}">
         <div class="doctor-card__image">{portrait(item)}</div>
         <div class="doctor-card__body">{labels}<h3>{escape(item['title'])}</h3><p>{escape(item['role'])}</p></div>
     </article>'''
@@ -404,9 +420,8 @@ for key, group in by_category.items():
         write(item['url'], layout(title, item['url'], summary, body))
 
 team_path = '/team/'
-team_content = f'''{intro('Ветеринарные врачи', 'Выберите врача по специализации или филиалу.', label='Врачи')}
-<div class="wrap page-body" data-filter-scope="team">{filter_field('Фамилия, специальность или филиал', 'Найти врача')}
-<div class="people-grid">{''.join(doctor_card(item) for item in team)}</div></div>'''
+team_content = f'''{intro('Ветеринарные врачи', label='Врачи')}
+<div class="wrap page-body people-grid">{''.join(doctor_card(item) for item in team)}</div>'''
 write(team_path, layout('Ветеринарные врачи', team_path, 'Ветеринарные врачи Смоленска и Новосельцев.', team_content))
 
 price_path = '/price/'
@@ -435,6 +450,51 @@ contacts = f'''{intro('Контакты и запись', 'Выберите уд
 <details class="plain-details"><summary>Другие филиалы сети</summary><p>Адреса ветеринарных центров в России и Беларуси размещены на сайте сети.</p>{button('Посмотреть филиалы сети', ORIGINAL + contacts_path, 'secondary')}</details>
 </div>'''
 write(contacts_path, layout('Контакты и запись', contacts_path, 'Контакты ветеринарного центра в Смоленске и Новосельцах. Телефоны, часы работы, маршруты и запись.', contacts))
+
+booking_title = 'Запись на приём'
+booking_description = 'Позвоните в нужный филиал или оставьте заявку на обратный звонок.'
+booking_page = f'''{intro(booking_title, booking_description)}
+<div class="wrap page-body action-page">
+  {booking_phones()}
+  <div class="inline-actions">
+    {button('Оставить заявку на сайте клиники', BOOK_URL, 'primary', 'calendar')}
+    {button('Адреса филиалов', contacts_path, 'secondary')}
+  </div>
+</div>'''
+write(BOOKING_PATH, layout(booking_title, BOOKING_PATH, booking_description, booking_page))
+
+login_title = 'Вход в личный кабинет'
+login_page = f'''{intro(login_title, label='Вход')}
+<div class="wrap page-body action-page">
+  <div class="login-panel">
+    <p class="notice">{icon('info')}<span>Это демонстрационная страница. Вход пока недоступен.</span></p>
+    <fieldset disabled aria-label="Данные для входа">
+      <label>Электронная почта<input type="email" placeholder="name@example.com"></label>
+      <label>Пароль<input type="password"></label>
+      <button class="button button--primary" type="button">Войти</button>
+    </fieldset>
+  </div>
+  <div class="inline-actions">
+    {button('Записаться на приём', BOOKING_PATH, 'secondary')}
+    {button('Связаться с клиникой', contacts_path, 'secondary')}
+  </div>
+</div>'''
+write(LOGIN_PATH, layout(login_title, LOGIN_PATH, 'Демонстрационная страница входа в личный кабинет.', login_page))
+
+documents_title = 'Документы клиники'
+documents = (
+    ('Политика конфиденциальности', ORIGINAL + '/policy/'),
+    ('Пользовательское соглашение', ORIGINAL + '/agreement/'),
+    ('Использование файлов cookie', ORIGINAL + '/aboutcookie/'),
+    ('Публичный договор (PDF)', ORIGINAL + '/wp-content/uploads/folder2/06/%D0%9E%D1%84%D0%B5%D1%80%D1%82%D0%B0.pdf'),
+)
+documents_page = f'''{intro(documents_title)}
+<div class="wrap page-body action-page">
+  <ul class="document-list">
+    {''.join(f'<li><a class="text-link" href="{href}">{title}</a></li>' for title, href in documents)}
+  </ul>
+</div>'''
+write(DOCUMENTS_PATH, layout(documents_title, DOCUMENTS_PATH, 'Официальные документы ООО «ВетЭксперт».', documents_page))
 
 about_path = '/about-us/'
 about = f'''{intro('О ветеринарном центре', 'Ветеринарный центр доктора Алексея Александровича Базылевского.', label='О центре')}
@@ -489,9 +549,13 @@ search_page = f'''{intro('Поиск по сайту', 'Найдите нужн�
 write(search_path, layout('Поиск', search_path, 'Поиск по услугам, врачам и разделам.', search_page))
 
 search_index = [{'title': title, 'url': url, 'kind': 'Раздел'} for url, title in SECTIONS.items()]
+search_index.extend([
+    {'title': booking_title, 'url': BOOKING_PATH, 'kind': 'Раздел'},
+    {'title': documents_title, 'url': DOCUMENTS_PATH, 'kind': 'Раздел'},
+])
 for records, kind in [(services, 'Услуга'), (team, 'Врач'), (stock, 'Новости и акции'), (news, 'Статья')]:
     for record in records:
-        url = f"{team_path}?{urlencode({'doctor': record['title']})}" if kind == 'Врач' else record['url']
+        url = f'{team_path}#{doctor_anchor(record)}' if kind == 'Врач' else record['url']
         search_index.append({'title': record['title'], 'url': url, 'kind': kind, 'keywords': record.get('role', '')})
 (DIST / 'assets' / 'search.json').write_text(json.dumps(search_index, ensure_ascii=False), encoding='utf-8')
 

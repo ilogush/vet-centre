@@ -33,6 +33,7 @@ h3{font-size:1.24rem}
 .header__actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .icon-button{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:white;color:var(--ink)}
 .icon-button:hover{border-color:#b4ccef;background:var(--wash);color:var(--brand)}
+.header-login[aria-current]{border-color:#b4ccef;background:var(--wash);color:var(--brand)}
 .messenger-links{display:flex;align-items:center;gap:5px}
 .messenger-link{width:41px;height:41px;border-color:transparent}
 .messenger-link--max{background:#f0edff}
@@ -158,7 +159,6 @@ h3{font-size:1.24rem}
 .search-field input:focus-visible{outline:none}
 .search-field input::placeholder{color:#5b708b}
 .filter-empty{padding:21px 0;color:var(--muted)}
-[data-filter-scope]>.search-field+[hidden]+.people-grid,[data-filter-scope]>.search-field+[hidden]+.price-list{margin-top:25px}
 .directory-group{margin-top:35px}
 .directory-group h2{margin-bottom:17px;font-size:clamp(1.55rem,3vw,2.42rem)}
 .service-list{columns:3;column-gap:25px;margin:0;padding-left:27px}
@@ -192,6 +192,14 @@ h3{font-size:1.24rem}
 .callout .button{flex-shrink:0}
 .callout p{color:var(--muted);margin-top:8px;max-width:640px}
 .inline-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.action-page{max-width:620px}
+.login-panel{border:1px solid var(--line);border-radius:18px;padding:clamp(16px,4vw,28px);margin-bottom:17px}
+.login-panel fieldset{display:grid;gap:16px;border:0;padding:0;margin:0;min-width:0}
+.login-panel label{display:grid;gap:6px;font-weight:600}
+.login-panel input{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--wash);color:var(--ink);opacity:1;font-weight:400}
+.login-panel input::placeholder{color:var(--muted)}
+.login-panel button{justify-self:start;background:#e1ebf8;border-color:#e1ebf8;color:var(--muted);cursor:default}
+.document-list{display:grid;gap:12px;margin:0;padding-left:23px}
 .gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:1.45;border-radius:15px}
 .post-detail{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px}
 .post-detail .post-date{width:100%;color:var(--muted)}
@@ -255,6 +263,7 @@ html:has(.menu-drawer[open]){overflow:hidden;scrollbar-gutter:stable}
 @media(max-width:700px){
   :root{--header-height:64px}
   .header__inner{gap:9px}
+  .header .brand{min-width:0;flex-shrink:1}
   .brand{gap:7px}
   .brand img{width:40px;height:40px}
   .brand strong{font-size:.91rem}

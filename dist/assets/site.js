@@ -65,9 +65,9 @@ const matches = (text, terms) => terms.every(term => normalize(text).includes(te
 for (const scope of document.querySelectorAll('[data-filter-scope]')) {
   const field = scope.querySelector('[data-filter]');
   const groups = [...scope.querySelectorAll('.filter-group')];
-  const entries = [...scope.querySelectorAll('.service-card,.service-list li,.doctor-card,.price-row')];
+  const entries = [...scope.querySelectorAll('.service-card,.service-list li,.price-row')];
   const originalStates = new Map(groups.filter(group => group.tagName === 'DETAILS').map(group => [group, group.open]));
-  function applyFilter() {
+  field.addEventListener('input', () => {
     const terms = termsOf(field.value);
     let count = 0;
     for (const entry of entries) {
@@ -84,16 +84,7 @@ for (const scope of document.querySelectorAll('[data-filter-scope]')) {
       }
     }
     scope.querySelector('.filter-empty').hidden = count !== 0;
-  }
-  field.addEventListener('input', applyFilter);
-
-  if (scope.dataset.filterScope === 'team') {
-    const doctor = new URLSearchParams(location.search).get('doctor');
-    if (doctor) {
-      field.value = doctor;
-      applyFilter();
-    }
-  }
+  });
 }
 
 let searchIndex;
@@ -110,6 +101,14 @@ function loadSearchIndex() {
 
 for (const input of document.querySelectorAll('[data-site-search]')) {
   const resultBox = input.closest('.dialog__body,.search-page').querySelector('.search-results');
+  const dialog = input.closest('dialog');
+  if (dialog) {
+    resultBox.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest('a');
+      if (link?.pathname === location.pathname && link.hash) dialog.close();
+    });
+  }
   let revision = 0;
   input.addEventListener('input', async () => {
     const request = ++revision;
