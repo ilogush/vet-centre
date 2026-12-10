@@ -1,0 +1,5073 @@
+{
+  "services": [
+    {
+      "url": "/services/anesteziologiya/anesteziologiya-dlya-zhivotnyh/",
+      "title": "Анестезиология",
+      "category": "anesteziologiya",
+      "heading": "Анестезиология для животных в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/anesteziologia-4.jpg"
+    },
+    {
+      "url": "/services/vakcinaciya/vakcinaciya-zhivotnyh/",
+      "title": "Вакцинация",
+      "category": "vakcinaciya",
+      "heading": "Вакцинация животных в Смоленске",
+      "date": "06.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/vakcinacia-3.jpg"
+    },
+    {
+      "url": "/services/dermatologiya/veterinarnyy-dermatolog/",
+      "title": "Дерматология",
+      "category": "dermatologiya",
+      "heading": "Врач-дерматолог для животных в Смоленске",
+      "date": "06.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/dermatologia-3.jpg"
+    },
+    {
+      "url": "/services/kardiologiya/veterinarnyy-kardiolog/",
+      "title": "Кардиология",
+      "category": "kardiologiya",
+      "heading": "Ветеринарный врач-кардиолог для животных в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/kardiologia-3.jpg"
+    },
+    {
+      "url": "/services/kompleksnaya-diagnostika/obsledovanie-zhivotnyh/",
+      "title": "Комплексная диагностика",
+      "category": "kompleksnaya-diagnostika",
+      "heading": "Комплексная диагностика животных (check up/диспансеризация)",
+      "date": "28.05.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/05/vrach-slushaet-sobaku-stetoskopom.jpg"
+    },
+    {
+      "url": "/services/issledovaniya-i-diagnostika/laboratornye-analizy-i-diagnostika/",
+      "title": "Лабораторные исследования и диагностика",
+      "category": "issledovaniya-i-diagnostika",
+      "heading": "Лабораторные исследования и диагностика животных",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/laboratornaja-diagnostica-2.jpg"
+    },
+    {
+      "url": "/services/issledovaniya-i-diagnostika/obshchiy-analiz-krovi-zhivotnym/",
+      "title": "Общий анализ крови",
+      "category": "issledovaniya-i-diagnostika",
+      "heading": "Общий анализ крови",
+      "date": "13.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/obshchiy-analiz-krovi.jpg"
+    },
+    {
+      "url": "/services/issledovaniya-i-diagnostika/analiz-mochi-zhivotnym/",
+      "title": "Общий анализ мочи",
+      "category": "issledovaniya-i-diagnostika",
+      "heading": "Общий анализ мочи",
+      "date": "12.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/analiz-mochi.jpg"
+    },
+    {
+      "url": "/services/issledovaniya-i-diagnostika/biohimicheskiy-analiz-krovi-zhivotnym/",
+      "title": "Биохимический анализ крови",
+      "category": "issledovaniya-i-diagnostika",
+      "heading": "Биохимический анализ крови",
+      "date": "10.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/biohimicheskiy-analiz-krovi.jpg"
+    },
+    {
+      "url": "/services/issledovaniya-i-diagnostika/analiz-na-gormony-zhivotnym/",
+      "title": "Анализ на гормоны",
+      "category": "issledovaniya-i-diagnostika",
+      "heading": "Анализ на гормоны",
+      "date": "08.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/analiz-na-gormony.jpg"
+    },
+    {
+      "url": "/services/issledovaniya-i-diagnostika/test-na-titr-antitel-k-virusu-beshenstva/",
+      "title": "Тест на определение титра антител к вирусу бешенства",
+      "category": "issledovaniya-i-diagnostika",
+      "heading": "Тест на определение титра антител к вирусу бешенства",
+      "date": "02.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/2026/07/u-sobaki-vrach-beret-analiz.jpg"
+    },
+    {
+      "url": "/services/magnitno-rezonansnaya-tomografiya/sdelat-mrt-zhivotnomu/",
+      "title": "Магнитно-резонансная томография (МРТ)",
+      "category": "magnitno-rezonansnaya-tomografiya",
+      "heading": "МРТ для животных в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/mrt-2.jpg"
+    },
+    {
+      "url": "/services/nevrologiya/veterinarnyy-nevrolog/",
+      "title": "Неврология",
+      "category": "nevrologiya",
+      "heading": "Ветеринарный врач-невролог для животных",
+      "date": "07.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/nevrologia-1.jpg"
+    },
+    {
+      "url": "/services/obshchaya-terapiya/veterinarnyy-terapevt/",
+      "title": "Общая терапия",
+      "category": "obshchaya-terapiya",
+      "heading": "Ветеринарный врач-терапевт для животных в Смоленске",
+      "date": "06.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/terapia-3.jpg"
+    },
+    {
+      "url": "/services/onkologiya/veterinarnyy-onkolog/",
+      "title": "Онкология",
+      "category": "onkologiya",
+      "heading": "Ветеринарный врач-онколог для животных",
+      "date": "12.05.2026",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/onkologia-3.jpg"
+    },
+    {
+      "url": "/services/onkologiya/himioterapiya-dlya-zhivotnyh/",
+      "title": "Химиотерапия",
+      "category": "onkologiya",
+      "heading": "Химиотерапия",
+      "date": "12.05.2026",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder6/05/sobake-vvodyat-uklo.jpg"
+    },
+    {
+      "url": "/services/ortopediya-i-travmatologiya/veterinarnyy-travmatolog-i-ortoped/",
+      "title": "Ортопедия и травматология",
+      "category": "ortopediya-i-travmatologiya",
+      "heading": "Врач травматолог-ортопед для животных в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/travmatologia-2.jpg"
+    },
+    {
+      "url": "/services/oftalmologiya/veterinarnyy-oftalmolog/",
+      "title": "Офтальмология",
+      "category": "oftalmologiya",
+      "heading": "Ветеринарный врач-офтальмолог в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/oftalmologia-3.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/sdelat-rentgen-zhivotnomu/",
+      "title": "Рентгенодиагностика",
+      "category": "rentgenodiagnostika",
+      "heading": "Ветеринарный врач-рентгенолог в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/rentgen-3.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-lapy-zhivotnomu/",
+      "title": "Лапы",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген лапы",
+      "date": "13.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/sobaka-i-rentgen-apparat-768x1024.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-legkih-zhivotnomu/",
+      "title": "Легких",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген легких",
+      "date": "12.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/koshke-delayut-rentgen.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-zubov-zhivotnomu/",
+      "title": "Зубов",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген зубов",
+      "date": "11.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/rentgen-zubov.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-bryushnoy-polosti-zhivotnomu/",
+      "title": "Брюшной полости",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген брюшной полости",
+      "date": "10.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/rentgen-bryushnoy-polosti.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-grudnoy-kletki-zhivotnomu/",
+      "title": "Грудной клетки",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген грудной клетки",
+      "date": "09.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/rentgen-grudnoy-kletki.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-zheludka-zhivotnomu/",
+      "title": "Желудка",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген желудка",
+      "date": "08.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/rentgen-zheludka.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-pozvonochnika-zhivotnomu/",
+      "title": "Позвоночника",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген позвоночника",
+      "date": "07.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/rentgen-pozvonochnika.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-kishechnika/",
+      "title": "Кишечника",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген кишечника",
+      "date": "06.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/rentgen-kishechnika.jpg"
+    },
+    {
+      "url": "/services/rentgenodiagnostika/rentgen-serdca-zhivotnomu/",
+      "title": "Сердца",
+      "category": "rentgenodiagnostika",
+      "heading": "Рентген сердца",
+      "date": "05.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/rentgen-serdca.jpg"
+    },
+    {
+      "url": "/services/stacionar-orit/stacionar-orit-dlya-zhivotnyh/",
+      "title": "Стационар (ОРИТ)",
+      "category": "stacionar-orit",
+      "heading": "Стационар (ОРИТ) для животных в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/stacionar-3.jpg"
+    },
+    {
+      "url": "/services/stomatologiya/veterinarnyy-stomatolog/",
+      "title": "Стоматология",
+      "category": "stomatologiya",
+      "heading": "Ветеринарный стоматолог в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/stomatologia-1.jpg"
+    },
+    {
+      "url": "/services/stomatologiya/uz-chistka-zubov-zhivotnomu/",
+      "title": "Ультразвуковая чистка зубов",
+      "category": "stomatologiya",
+      "heading": "Ультразвуковая чистка зубов животным",
+      "date": "13.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/uz-chistka-zubov.jpg"
+    },
+    {
+      "url": "/services/uzi-dlya-zhivotnyh/sdelat-uzi-zhivotnomu/",
+      "title": "Ультразвуковая диагностика (УЗИ)",
+      "category": "uzi-dlya-zhivotnyh",
+      "heading": "УЗИ для животных в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/uzi-1.jpg"
+    },
+    {
+      "url": "/services/urologiya-i-nefrologiya/veterinarnyy-nefrolog/",
+      "title": "Урология и нефрология",
+      "category": "urologiya-i-nefrologiya",
+      "heading": "Ветеринарный врач-нефролог в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/nefrologia-3.jpg"
+    },
+    {
+      "url": "/services/hirurgiya/veterinarnyy-hirurg/",
+      "title": "Хирургия",
+      "category": "hirurgiya",
+      "heading": "Ветеринарный хирург для животных в Смоленске",
+      "date": "06.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/hirurgia-2.jpg"
+    },
+    {
+      "url": "/services/hirurgiya/sterilizaciya-sobaki/",
+      "title": "Стерилизация собаки",
+      "category": "hirurgiya",
+      "heading": "Стерилизация собаки",
+      "date": "05.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/lezhashchaya-sobaka-v-zashchitnom-vorotnike.jpg"
+    },
+    {
+      "url": "/services/hirurgiya/kastraciya-sobaki/",
+      "title": "Кастрация собаки",
+      "category": "hirurgiya",
+      "heading": "Кастрация собаки",
+      "date": "04.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/sobaka-pered-kastraciey.jpg"
+    },
+    {
+      "url": "/services/hirurgiya/sterilizaciya-koshki/",
+      "title": "Стерилизация кошек",
+      "category": "hirurgiya",
+      "heading": "Стерилизация кошек",
+      "date": "05.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/lezhashchaya-koshka-v-popone.jpg"
+    },
+    {
+      "url": "/services/hirurgiya/kastraciya-kota/",
+      "title": "Кастрация кота",
+      "category": "hirurgiya",
+      "heading": "Кастрация кота",
+      "date": "03.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/seryy-kot-zavernut-v-polotence.jpg"
+    },
+    {
+      "url": "/services/chipirovanie/chipirovanie-zhivotnyh/",
+      "title": "Чипирование",
+      "category": "chipirovanie",
+      "heading": "Чипирование животных в Смоленске",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/chipirovanie-3.jpg"
+    },
+    {
+      "url": "/services/evtanaziya/evtanaziya-zhivotnyh/",
+      "title": "Эвтаназия",
+      "category": "evtanaziya",
+      "heading": "Усыпление (эвтаназия) животного в Смоленске",
+      "date": "17.04.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/spyashchiy-kot.jpg"
+    },
+    {
+      "url": "/services/ekzoticheskie-zhivotnye/priem-ekzoticheskih-zhivotnyh/",
+      "title": "Экзотические животные",
+      "category": "ekzoticheskie-zhivotnye",
+      "heading": "Прием экзотических животных",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/ekzoticheskie-zhivotnye-4.jpg"
+    },
+    {
+      "url": "/services/uzi-dlya-zhivotnyh/uzi-serdca-zhivotnomu/",
+      "title": "УЗИ сердца",
+      "category": "uzi-dlya-zhivotnyh",
+      "heading": "УЗИ сердца",
+      "date": "12.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/uzi-serdca-kotu.jpg"
+    },
+    {
+      "url": "/services/uzi-dlya-zhivotnyh/uzi-zhivotnomu-pri-beremennosti/",
+      "title": "УЗИ при беременности",
+      "category": "uzi-dlya-zhivotnyh",
+      "heading": "УЗИ при беременности",
+      "date": "13.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/uzi-zhivotnomu-pri-beremennosti.jpg"
+    },
+    {
+      "url": "/services/ekzoticheskie-zhivotnye/vrach-gerpetolog/",
+      "title": "Врач-герпетолог в Смоленске",
+      "category": "ekzoticheskie-zhivotnye",
+      "heading": "Врач-герпетолог в Смоленске",
+      "date": "13.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/yashchirica.jpg"
+    }
+  ],
+  "categories": {
+    "/services/anesteziologiya/": "Анестезиология",
+    "/services/vakcinaciya/": "Вакцинация",
+    "/services/dermatologiya/": "Дерматология",
+    "/services/kardiologiya/": "Кардиология",
+    "/services/kompleksnaya-diagnostika/": "Комплексная диагностика",
+    "/services/issledovaniya-i-diagnostika/": "Лабораторные исследования и диагностика",
+    "/services/magnitno-rezonansnaya-tomografiya/": "Магнитно-резонансная томография (МРТ)",
+    "/services/nevrologiya/": "Неврология",
+    "/services/obshchaya-terapiya/": "Общая терапия",
+    "/services/onkologiya/": "Онкология",
+    "/services/ortopediya-i-travmatologiya/": "Ортопедия и травматология",
+    "/services/oftalmologiya/": "Офтальмология",
+    "/services/rentgenodiagnostika/": "Рентгенодиагностика",
+    "/services/stacionar-orit/": "Стационар (ОРИТ)",
+    "/services/stomatologiya/": "Стоматология",
+    "/services/uzi-dlya-zhivotnyh/": "Ультразвуковая диагностика (УЗИ)",
+    "/services/urologiya-i-nefrologiya/": "Урология и нефрология",
+    "/services/hirurgiya/": "Хирургия",
+    "/services/chipirovanie/": "Чипирование",
+    "/services/evtanaziya/": "Эвтаназия",
+    "/services/ekzoticheskie-zhivotnye/": "Экзотические животные"
+  },
+  "team": [
+    {
+      "url": "/team/bazylevsky-a-a/",
+      "title": "Базылевский Алексей Александрович",
+      "role": "Главный врач, руководитель сети клиник",
+      "branch": "network",
+      "imageUrl": "",
+      "heading": "Базылевский Алексей Александрович",
+      "date": "22.05.2022",
+      "topics": [
+        "Сертификаты"
+      ],
+      "image": "/assets/team/bazylevsky-a-a.webp",
+      "portraitLayout": [
+        -0.91,
+        -1.89,
+        1.05
+      ]
+    },
+    {
+      "url": "/team/bulakova-nargiz-muradovna-veterinarnyy-vrach/",
+      "title": "Булакова Наргиз Мурадовна",
+      "role": "Ветеринарный врач",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Булакова Наргиз Мурадовна",
+      "date": "22.05.2022",
+      "topics": [
+        "Сертификаты"
+      ],
+      "image": "/assets/team/bulakova-nargiz-muradovna-veterinarnyy-vrach.webp",
+      "portraitLayout": [
+        -1.73,
+        -1.92,
+        1.1
+      ]
+    },
+    {
+      "url": "/team/vetvrach-burnosov-boris-yurevich/",
+      "title": "Бурносов Борис Юрьевич",
+      "role": "Ветеринарный врач-экзотолог",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Бурносов Борис Юрьевич",
+      "date": "20.07.2022",
+      "topics": [
+        "Образование",
+        "Курсы и Конференции",
+        "Работа",
+        "Вопрос-ответ",
+        "Сертификаты"
+      ],
+      "image": "/assets/team/vetvrach-burnosov-boris-yurevich.webp",
+      "portraitLayout": [
+        -1.59,
+        1.9,
+        1.051
+      ]
+    },
+    {
+      "url": "/team/veterinarnyy-vrach-glushenok-polina-nikolaevna/",
+      "title": "Глушенок Полина Николаевна",
+      "role": "Ветеринарный врач-дерматолог",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Глушенок Полина Николаевна",
+      "date": "12.03.2025",
+      "topics": [
+        "Образование",
+        "Вопрос-ответ"
+      ],
+      "image": "/assets/team/veterinarnyy-vrach-glushenok-polina-nikolaevna.webp",
+      "portraitLayout": [
+        -2.95,
+        5.39,
+        1.116
+      ]
+    },
+    {
+      "url": "/team/zaharenkova-tatyana-veterinarnyy-vrach/",
+      "title": "Захаренкова Татьяна Андреевна",
+      "role": "Ветеринарный врач дерматолог",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Захаренкова Татьяна Андреевна",
+      "date": "22.05.2022",
+      "topics": [
+        "Образование",
+        "Повышение квалификации",
+        "Вопрос-ответ",
+        "Сертификаты"
+      ],
+      "image": "/assets/team/zaharenkova-tatyana-veterinarnyy-vrach.webp",
+      "portraitLayout": [
+        -2.05,
+        -2.1,
+        1.05
+      ]
+    },
+    {
+      "url": "/team/ivlieva-galina-igorevna-veterinarnyy-vrach-oftalmolog/",
+      "title": "Ивлиева Галина Игоревна",
+      "role": "Ветеринарный врач-офтальмолог",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Ивлиева Галина Игоревна",
+      "date": "22.05.2022",
+      "topics": [
+        "Сертификаты"
+      ],
+      "image": "/assets/team/ivlieva-galina-igorevna-veterinarnyy-vrach-oftalmolog.webp",
+      "portraitLayout": [
+        0.32,
+        10.37,
+        1.4
+      ]
+    },
+    {
+      "url": "/team/kotov-denis-dmitrievich-veterinarnyy-vrach/",
+      "title": "Котов Денис Дмитриевич",
+      "role": "Ветеринарный врач-хирург, стоматолог",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Котов Денис Дмитриевич",
+      "date": "22.05.2022",
+      "topics": [
+        "Обучение",
+        "Опыт работы",
+        "Вопрос-ответ",
+        "Сертификаты"
+      ],
+      "image": "/assets/team/kotov-denis-dmitrievich-veterinarnyy-vrach.webp",
+      "portraitLayout": [
+        0.32,
+        2.0,
+        1.091
+      ]
+    },
+    {
+      "url": "/team/mizina-elizaveta-vladislavovna/",
+      "title": "Мизина Елизавета Владиславовна",
+      "role": "Ветеринарный врач-терапевт",
+      "branch": "novoseltsy",
+      "imageUrl": "",
+      "heading": "Мизина Елизавета Владиславовна",
+      "date": "17.02.2026",
+      "topics": [],
+      "image": "/assets/team/mizina-elizaveta-vladislavovna.webp",
+      "portraitLayout": [
+        -0.86,
+        -0.73,
+        1.071
+      ]
+    },
+    {
+      "url": "/team/ratomskij-gleb-gennadevich/",
+      "title": "Ратомский Глеб Геннадьевич",
+      "role": "Ветеринарный врач-пульмонолог, рентгенолог, терапевт",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Ратомский Глеб Геннадьевич",
+      "date": "12.03.2025",
+      "topics": [
+        "Образование",
+        "Вопрос-ответ"
+      ],
+      "image": "/assets/team/ratomskij-gleb-gennadevich.webp",
+      "portraitLayout": [
+        -2.64,
+        -2.92,
+        1.124
+      ]
+    },
+    {
+      "url": "/team/sorokin-pavel-alekseevich-veterinarnyy-vrach/",
+      "title": "Сорокин Павел Алексеевич",
+      "role": "Ветеринарный врач общей практики",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Сорокин Павел Алексеевич",
+      "date": "22.05.2022",
+      "topics": [
+        "Образование",
+        "Вопрос-ответ",
+        "Сертификаты"
+      ],
+      "image": "/assets/team/sorokin-pavel-alekseevich-veterinarnyy-vrach.webp",
+      "portraitLayout": [
+        0.38,
+        13.98,
+        1.363
+      ]
+    },
+    {
+      "url": "/team/sulejmanova-yuliya-faritovna/",
+      "title": "Сулейманова Юлия Фаритовна",
+      "role": "Ветеринарный врач-анестезиолог",
+      "branch": "smolensk",
+      "imageUrl": "",
+      "heading": "Сулейманова Юлия Фаритовна",
+      "date": "06.10.2025",
+      "topics": [],
+      "image": "/assets/team/sulejmanova-yuliya-faritovna.webp",
+      "portraitLayout": [
+        -0.56,
+        1.4,
+        1.093
+      ]
+    }
+  ],
+  "stock": [
+    {
+      "url": "/stock/klubusfest-priyuty/",
+      "source": "https://smolensk.vet-centre.ru/stock/klubusfest-priyuty/",
+      "title": "Ветеринарный центр доктора Базылевского А.А. стал официальным партнёром благотворительной выставки «КлубусФЕСТ-Приюты»",
+      "date": "26.10.2026",
+      "imageUrl": "",
+      "heading": "Ветеринарный центр доктора Базылевского А.А. стал официальным партнёром благотворительной выставки «КлубусФЕСТ-Приюты»",
+      "image": "/assets/stock-klubusfest-priyuty.webp"
+    },
+    {
+      "url": "/stock/ekspress-chekap-za-25-chasa/",
+      "source": "https://smolensk.vet-centre.ru/stock/ekspress-chekap-za-25-chasa/",
+      "title": "Экспресс-чекап за 2,5 часа!",
+      "date": "09.06.2026",
+      "imageUrl": "",
+      "heading": "Экспресс-чекап за 2,5 часа!",
+      "image": "/assets/stock-ekspress-chekap-za-25-chasa.webp"
+    },
+    {
+      "url": "/stock/specialnaya-cena-na-priem-dermatologa/",
+      "source": "https://smolensk.vet-centre.ru/stock/specialnaya-cena-na-priem-dermatologa/",
+      "title": "Специальная цена на прием дерматолога",
+      "date": "04.06.2026",
+      "imageUrl": "",
+      "heading": "Специальная цена на прием дерматолога",
+      "image": "/assets/stock-specialnaya-cena-na-priem-dermatologa.webp"
+    },
+    {
+      "url": "/stock/smolensk-vozobnovlenie-raboty-v-kruglosutochnom-rezhime/",
+      "source": "https://smolensk.vet-centre.ru/stock/smolensk-vozobnovlenie-raboty-v-kruglosutochnom-rezhime/",
+      "title": "Филиал «Смоленск» возобновляет работу в круглосуточном режиме!",
+      "date": "01.06.2026",
+      "imageUrl": "",
+      "heading": "Филиал «Смоленск» возобновляет работу в круглосуточном режиме!",
+      "image": "/assets/stock-smolensk-vozobnovlenie-raboty-v-kruglosutochnom-rezhime.webp"
+    },
+    {
+      "url": "/stock/akciya-na-sanaciyu-rotovoj-polosti-spb/",
+      "source": "https://smolensk.vet-centre.ru/stock/akciya-na-sanaciyu-rotovoj-polosti-spb/",
+      "title": "Акция на санацию ротовой полости",
+      "date": "08.05.2026",
+      "imageUrl": "",
+      "heading": "Акция на санацию ротовой полости",
+      "image": "/assets/stock-akciya-na-sanaciyu-rotovoj-polosti-spb.webp"
+    },
+    {
+      "url": "/stock/vozmozhny-problemy-so-svyazyu-v-prazdnichnye-dni/",
+      "source": "https://smolensk.vet-centre.ru/stock/vozmozhny-problemy-so-svyazyu-v-prazdnichnye-dni/",
+      "title": "Возможны проблемы со связью в праздничные дни",
+      "date": "05.05.2026",
+      "imageUrl": "",
+      "heading": "Возможны проблемы со связью в праздничные дни",
+      "image": "/assets/stock-vozmozhny-problemy-so-svyazyu-v-prazdnichnye-dni.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/stock/my-otkryli-novyj-filial-v-novoselcax/",
+      "source": "https://vet-centre.ru/stock/my-otkryli-novyj-filial-v-novoselcax/",
+      "title": "Мы открыли новый филиал в Новосельцах!",
+      "date": "13.02.2026",
+      "imageUrl": "",
+      "image": "/assets/stock-my-otkryli-novyj-filial-v-novoselcax.webp"
+    },
+    {
+      "url": "/stock/vnimanie-pereboi-v-rabote-messendzherov/",
+      "source": "https://smolensk.vet-centre.ru/stock/vnimanie-pereboi-v-rabote-messendzherov/",
+      "title": "Внимание! Перебои в работе мессенджеров!",
+      "date": "28.11.2025",
+      "imageUrl": "",
+      "heading": "Внимание! Перебои в работе мессенджеров!",
+      "image": "/assets/stock-vnimanie-pereboi-v-rabote-messendzherov.webp"
+    },
+    {
+      "url": "/stock/stomatologicheskie-uslugi-dlya-vashix-pitomcev/",
+      "source": "https://smolensk.vet-centre.ru/stock/stomatologicheskie-uslugi-dlya-vashix-pitomcev/",
+      "title": "Стоматологические услуги для ваших питомцев",
+      "date": "26.11.2025",
+      "imageUrl": "",
+      "heading": "Стоматологические услуги для ваших питомцев",
+      "image": "/assets/stock-stomatologicheskie-uslugi-dlya-vashix-pitomcev.webp"
+    },
+    {
+      "url": "/stock/priem-vedet-veterinarnyj-vrach-nevrolog-nejroxirurg/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vedet-veterinarnyj-vrach-nevrolog-nejroxirurg/",
+      "title": "Прием ведет ветеринарный врач-невролог, ортопед, хирург",
+      "date": "06.10.2025",
+      "imageUrl": "",
+      "heading": "Прием ведет ветеринарный врач-невролог, ортопед, хирург",
+      "image": "/assets/stock-priem-vedet-veterinarnyj-vrach-nevrolog-nejroxirurg.webp"
+    },
+    {
+      "url": "/stock/akciya-na-uslugi-kastracii-i-sterilizacii/",
+      "source": "https://smolensk.vet-centre.ru/stock/akciya-na-uslugi-kastracii-i-sterilizacii/",
+      "title": "Акция на услуги кастрации и стерилизации",
+      "date": "02.07.2025",
+      "imageUrl": "",
+      "heading": "Акция на услуги кастрации и стерилизации",
+      "image": "/assets/stock-akciya-na-uslugi-kastracii-i-sterilizacii.webp"
+    },
+    {
+      "url": "/stock/priem-vedet-veterinarnyy-vrach-stomatolog/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vedet-veterinarnyy-vrach-stomatolog/",
+      "title": "Прием ведет ветеринарный врач-стоматолог",
+      "date": "06.05.2025",
+      "imageUrl": "",
+      "heading": "Прием ведет ветеринарный врач-стоматолог",
+      "image": "/assets/stock-priem-vedet-veterinarnyy-vrach-stomatolog.webp"
+    },
+    {
+      "url": "/stock/priemy-vedet-veterinarnyj-vrach-kardiolog/",
+      "source": "https://smolensk.vet-centre.ru/stock/priemy-vedet-veterinarnyj-vrach-kardiolog/",
+      "title": "Приемы ведет ветеринарный врач-кардиолог",
+      "date": "14.04.2025",
+      "imageUrl": "",
+      "heading": "Приемы ведет ветеринарный врач-кардиолог",
+      "image": "/assets/stock-priemy-vedet-veterinarnyj-vrach-kardiolog.webp"
+    },
+    {
+      "url": "/stock/priemy-larinoy-anny-vladimirovny/",
+      "source": "https://smolensk.vet-centre.ru/stock/priemy-larinoy-anny-vladimirovny/",
+      "title": "Приемы Лариной Анны Владимировны",
+      "date": "12.04.2025",
+      "imageUrl": "",
+      "heading": "Приемы Лариной Анны Владимировны",
+      "image": "/assets/stock-priemy-larinoy-anny-vladimirovny.webp"
+    },
+    {
+      "url": "/stock/priem-vedut-vrachi-belarusi/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vedut-vrachi-belarusi/",
+      "title": "Прием ведут врачи Беларуси",
+      "date": "28.03.2025",
+      "imageUrl": "",
+      "heading": "Прием ведут врачи Беларуси",
+      "image": "/assets/stock-priem-vedut-vrachi-belarusi.webp"
+    },
+    {
+      "url": "/stock/specialnaya-cena-na-vakcinaciyu/",
+      "source": "https://smolensk.vet-centre.ru/stock/specialnaya-cena-na-vakcinaciyu/",
+      "title": "Специальная цена на вакцинацию",
+      "date": "26.11.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/11/биокан-смоленск.jpg",
+      "heading": "Специальная цена на вакцинацию",
+      "image": ""
+    },
+    {
+      "url": "/stock/izmeneniya-v-rezhime-raboty/",
+      "source": "https://smolensk.vet-centre.ru/stock/izmeneniya-v-rezhime-raboty/",
+      "title": "Изменения в режиме работы с 01.11.2024 года",
+      "date": "29.10.2024",
+      "imageUrl": "",
+      "heading": "Изменения в режиме работы с 01.11.2024 года",
+      "image": "/assets/stock-izmeneniya-v-rezhime-raboty.webp"
+    },
+    {
+      "url": "/stock/skidka-na-priem-s-1-po-10/",
+      "source": "https://smolensk.vet-centre.ru/stock/skidka-na-priem-s-1-po-10/",
+      "title": "Скидка 10% на прием в нашем Ветеринарном центре!",
+      "date": "02.10.2024",
+      "imageUrl": "",
+      "heading": "Скидка 10% на прием в нашем Ветеринарном центре!",
+      "image": "/assets/stock-skidka-na-priem-s-1-po-10.webp"
+    },
+    {
+      "url": "/stock/v-veterinarnom-centre-vedet-priem-vrach-dietolog/",
+      "source": "https://smolensk.vet-centre.ru/stock/v-veterinarnom-centre-vedet-priem-vrach-dietolog/",
+      "title": "В Ветеринарном центре теперь ведет прием врач-диетолог!",
+      "date": "14.08.2024",
+      "imageUrl": "",
+      "heading": "В Ветеринарном центре теперь ведет прием врач-диетолог!",
+      "image": "/assets/stock-v-veterinarnom-centre-vedet-priem-vrach-dietolog.webp"
+    },
+    {
+      "url": "/stock/akciya-na-sanaciyu-rotovoj-polosti/",
+      "source": "https://smolensk.vet-centre.ru/stock/akciya-na-sanaciyu-rotovoj-polosti/",
+      "title": "Акция на санацию ротовой полости",
+      "date": "28.05.2024",
+      "imageUrl": "",
+      "heading": "Акция на санацию ротовой полости",
+      "image": "/assets/stock-akciya-na-sanaciyu-rotovoj-polosti.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/stock/izmeneniya-v-pravilax-vvoza-pitomcev-v-evrosoyuz/",
+      "source": "https://vet-centre.ru/stock/izmeneniya-v-pravilax-vvoza-pitomcev-v-evrosoyuz/",
+      "title": "Изменения в правилах ввоза питомцев в Евросоюз с 16 сентября 2024 года",
+      "date": "03.05.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/05/izmeneniya-v-vvoze-pitomcev-v-evrosoyuz.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/stock/programma-loyalnosti-skidki-na-zdorove/",
+      "source": "https://vet-centre.ru/stock/programma-loyalnosti-skidki-na-zdorove/",
+      "title": "Программа лояльности: скидки на здоровье",
+      "date": "03.04.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/04/programma-loyalnosti-russkim-chernym-tereram.jpg"
+    },
+    {
+      "url": "/stock/nam-5-let/",
+      "source": "https://smolensk.vet-centre.ru/stock/nam-5-let/",
+      "title": "Филиалу «Смоленск» пять лет!",
+      "date": "27.03.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/03/5-let.jpg",
+      "heading": "Филиалу «Смоленск» пять лет!"
+    },
+    {
+      "url": "/stock/zapis-na-spayday/",
+      "source": "https://smolensk.vet-centre.ru/stock/zapis-na-spayday/",
+      "title": "Открываем запись на SpayDay 2024!",
+      "date": "04.02.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/spay-day.jpg",
+      "heading": "Открываем запись на SpayDay 2024!"
+    },
+    {
+      "url": "/stock/goryachie-ceny-do-konca-leta/",
+      "source": "https://smolensk.vet-centre.ru/stock/goryachie-ceny-do-konca-leta/",
+      "title": "Горячие цены до конца лета!",
+      "date": "11.08.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/08/akciya-na-kastraciyu-i-sterilizaciyu.webp",
+      "heading": "Горячие цены до конца лета!"
+    },
+    {
+      "url": "/stock/vozobnovlyaem-rabotu-v-prezhnem-rezhime/",
+      "source": "https://smolensk.vet-centre.ru/stock/vozobnovlyaem-rabotu-v-prezhnem-rezhime/",
+      "title": "Возобновляем работу в прежнем режиме!",
+      "date": "03.08.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/08/e7CBFScCpsU.jpg",
+      "heading": "Возобновляем работу в прежнем режиме!"
+    },
+    {
+      "url": "/stock/priem-vedet-veterinarnyj-vrach-dermatolog/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vedet-veterinarnyj-vrach-dermatolog/",
+      "title": "Прием ведет ветеринарный врач-дерматолог!",
+      "date": "31.05.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/05/priem-veterinarnogo-vracha-dermatologa.jpg",
+      "heading": "Прием ведет ветеринарный врач-дерматолог!"
+    },
+    {
+      "url": "/stock/vakansiya-veterinarnogo-centra-v-smolenske/",
+      "source": "https://smolensk.vet-centre.ru/stock/vakansiya-veterinarnogo-centra-v-smolenske/",
+      "title": "Ищем в команду новых сотрудников",
+      "date": "12.05.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/05/smolensk-vakansii.jpg",
+      "heading": "Ищем в команду новых сотрудников"
+    },
+    {
+      "url": "/stock/izmeneniya-v-grafike-raboty-smolensk/",
+      "source": "https://smolensk.vet-centre.ru/stock/izmeneniya-v-grafike-raboty-smolensk/",
+      "title": "Изменения в режиме работы 24 и 25 апреля",
+      "date": "22.04.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/04/izmenenie-rezhima-raboty.jpg",
+      "heading": "Изменения в режиме работы 24 и 25 апреля"
+    },
+    {
+      "url": "/stock/mrt-diagnostika-dlya-zhivotnyh/",
+      "source": "https://smolensk.vet-centre.ru/stock/mrt-diagnostika-dlya-zhivotnyh/",
+      "title": "МРТ-диагностика для животных в Смоленске!",
+      "date": "28.03.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/mrt-diagnostika-dlya-zhivotnyh.jpg",
+      "heading": "МРТ-диагностика для животных в Смоленске!"
+    },
+    {
+      "url": "/stock/priem-vedet-vrach-oftalmolog/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vedet-vrach-oftalmolog/",
+      "title": "Прием ведет ветеринарный врач-офтальмолог!",
+      "date": "21.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/veterinarnyy-vrach-oftalmolog.jpg",
+      "heading": "Прием ведет ветеринарный врач-офтальмолог!"
+    },
+    {
+      "url": "https://vet-centre.ru/stock/mesyac-pomoshchi-domashnim-zhivotnym/",
+      "source": "https://vet-centre.ru/stock/mesyac-pomoshchi-domashnim-zhivotnym/",
+      "title": "Месяц помощи домашним животным",
+      "date": "20.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/mesyac-pomoshchi-domashnim-zhivotnym.jpg"
+    },
+    {
+      "url": "/stock/veterinarnaya-ortopediya-v-filiale-smolensk/",
+      "source": "https://smolensk.vet-centre.ru/stock/veterinarnaya-ortopediya-v-filiale-smolensk/",
+      "title": "Ветеринарная ортопедия в филиале «Смоленск»",
+      "date": "14.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/priem-veterinarnym-vrachom-marchenko.jpg",
+      "heading": "Ветеринарная ортопедия в филиале «Смоленск»"
+    },
+    {
+      "url": "/stock/priem-vracha-ekzotologa/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vracha-ekzotologa/",
+      "title": "Прием врача-экзотолога в Смоленске!",
+      "date": "10.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/priem-vracha-ekzotologa-1.jpg",
+      "heading": "Прием врача-экзотолога в Смоленске!"
+    },
+    {
+      "url": "/stock/priem-vracha-hirurga-v-smolenske/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vracha-hirurga-v-smolenske/",
+      "title": "Прием врача-хирурга в Смоленске!",
+      "date": "10.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/priem-vracha-hirurga.jpg",
+      "heading": "Прием врача-хирурга в Смоленске!"
+    },
+    {
+      "url": "/stock/veterinarnaya-stomatologiya-v-filiale-smolensk/",
+      "source": "https://smolensk.vet-centre.ru/stock/veterinarnaya-stomatologiya-v-filiale-smolensk/",
+      "title": "Ветеринарная стоматология в филиале «Смоленск»",
+      "date": "06.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/kogda-obrashchatsya-k-veterinarnomu-stomatologu.jpg",
+      "heading": "Ветеринарная стоматология в филиале «Смоленск»"
+    },
+    {
+      "url": "/stock/priem-vracha-travmatologa-ortopeda/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-vracha-travmatologa-ortopeda/",
+      "title": "ПРИЕМ ВРАЧА ТРАВМАТОЛОГА-ОРТОПЕДА В СМОЛЕНСКЕ!",
+      "date": "06.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/priyom-veterinarnym-ortopedom.jpg",
+      "heading": "ПРИЕМ ВРАЧА ТРАВМАТОЛОГА-ОРТОПЕДА В СМОЛЕНСКЕ!"
+    },
+    {
+      "url": "/stock/kogda-nuzhno-obrashchatsya-k-veterinarnomu-kardiologu/",
+      "source": "https://smolensk.vet-centre.ru/stock/kogda-nuzhno-obrashchatsya-k-veterinarnomu-kardiologu/",
+      "title": "Когда нужно обращаться к ветеринарному кардиологу?",
+      "date": "05.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/kogda-nuzhno-obrashchatsya-k-veterinarnomu-kardiologu.jpg",
+      "heading": "Когда нужно обращаться к ветеринарному кардиологу?"
+    },
+    {
+      "url": "/stock/kruglosutochnyy-stacionar-v-smolenske/",
+      "source": "https://smolensk.vet-centre.ru/stock/kruglosutochnyy-stacionar-v-smolenske/",
+      "title": "Круглосуточный стационар в филиале «Смоленск»",
+      "date": "03.11.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/kruglosutochnyy-stacionar.webp",
+      "heading": "Круглосуточный стационар в филиале «Смоленск»"
+    },
+    {
+      "url": "https://vet-centre.ru/stock/biohimicheskiy-ekspress-analiz-krovi/",
+      "source": "https://vet-centre.ru/stock/biohimicheskiy-ekspress-analiz-krovi/",
+      "title": "Биохимический экспресс-анализ крови",
+      "date": "21.10.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/10/biohimicheskiy-ekspress-analiz-krovi.webp"
+    },
+    {
+      "url": "/stock/importnye-vakciny-dlya-koshki-i-sobaki/",
+      "source": "https://smolensk.vet-centre.ru/stock/importnye-vakciny-dlya-koshki-i-sobaki/",
+      "title": "Импортные вакцины снова в наличии!",
+      "date": "22.09.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/09/importnye-vakciny-dlya-koshki-i-sobaki.webp",
+      "heading": "Импортные вакцины снова в наличии!"
+    },
+    {
+      "url": "/stock/veterinarnaya-mrt-diagnostika-v-smolenske/",
+      "source": "https://smolensk.vet-centre.ru/stock/veterinarnaya-mrt-diagnostika-v-smolenske/",
+      "title": "Ветеринарная МРТ-диагностика в Смоленске!",
+      "date": "11.07.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/mrt-diagnostika-dlya-zhivotnyh.webp",
+      "heading": "Ветеринарная МРТ-диагностика в Смоленске!"
+    },
+    {
+      "url": "/stock/den-otkrytyh-dverey-v-filiale-smolensk/",
+      "source": "https://smolensk.vet-centre.ru/stock/den-otkrytyh-dverey-v-filiale-smolensk/",
+      "title": "День открытых дверей в Филиале «Смоленск»",
+      "date": "19.06.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/06/den-otkrytyh-dverey-v-filiale-smolensk.jpg",
+      "heading": "День открытых дверей в Филиале «Смоленск»"
+    },
+    {
+      "url": "/stock/smolenskiy-filial-imeet-vysokiy-reyting/",
+      "source": "https://smolensk.vet-centre.ru/stock/smolenskiy-filial-imeet-vysokiy-reyting/",
+      "title": "УЖЕ ВТОРОЙ ГОД МЫ ПОЛУЧАЕМ НАГРАДУ",
+      "date": "05.05.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/smolenskiy-filial-imeet-vysokiy-reyting.jpg",
+      "heading": "УЖЕ ВТОРОЙ ГОД МЫ ПОЛУЧАЕМ НАГРАДУ"
+    },
+    {
+      "url": "/stock/grafik-raboty-na-ng/",
+      "source": "https://smolensk.vet-centre.ru/stock/grafik-raboty-na-ng/",
+      "title": "График работы на новогодние праздники",
+      "date": "28.12.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/grafik-raboty-na-novogodnie-prazdniki.jpg",
+      "heading": "График работы на новогодние праздники"
+    },
+    {
+      "url": "/stock/mrt-diagnostika-v-smolenske/",
+      "source": "https://smolensk.vet-centre.ru/stock/mrt-diagnostika-v-smolenske/",
+      "title": "СКОРО! МРТ-диагностика в Смоленске",
+      "date": "10.12.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/skoro-mrt-diagnostika-v-smolenske-4.jpg",
+      "heading": "СКОРО! МРТ-диагностика в Смоленске"
+    },
+    {
+      "url": "/stock/v-filiale-smolensk-novoe-oborudovanie/",
+      "source": "https://smolensk.vet-centre.ru/stock/v-filiale-smolensk-novoe-oborudovanie/",
+      "title": "В филиале Смоленск новое оборудование",
+      "date": "11.11.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/v-filiale-smolensk-novoe-oborudovanie-2.jpg",
+      "heading": "В филиале Смоленск новое оборудование"
+    },
+    {
+      "url": "/stock/filial-smolensk-vozobnovil-kruglosutochnuyu-rabotu/",
+      "source": "https://smolensk.vet-centre.ru/stock/filial-smolensk-vozobnovil-kruglosutochnuyu-rabotu/",
+      "title": "Филиал «Смоленск» возобновил работу в круглосуточном режиме",
+      "date": "09.11.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/filial-smolensk-vozobnovil-rabotu-v-kruglosutochnom-rezhime.jpg",
+      "heading": "Филиал «Смоленск» возобновил работу в круглосуточном режиме"
+    },
+    {
+      "url": "/news/komanda-bazylevskogo-na-nvc-2021/",
+      "source": "https://smolensk.vet-centre.ru/news/komanda-bazylevskogo-na-nvc-2021/",
+      "title": "Команда Базылевского на NVC-2021",
+      "date": "26.10.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/komanda-bazylevskogo-na-nvc-folder1.jpg",
+      "heading": "Команда Базылевского на NVC-2021"
+    },
+    {
+      "url": "/stock/smolensk-vremenno-ne-rabotaet-kruglosutochno/",
+      "source": "https://smolensk.vet-centre.ru/stock/smolensk-vremenno-ne-rabotaet-kruglosutochno/",
+      "title": "С 25 октября филиал Смоленск временно не ведется прием круглосуточно",
+      "date": "25.10.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/s-25-oktyabrya-filial-smolensk-vremenno-ne-vedetsya-priem-kruglosutochno.jpg",
+      "heading": "С 25 октября филиал Смоленск временно не ведется прием круглосуточно"
+    },
+    {
+      "url": "/stock/rezhim-raboty-vetcentra-bazylevskogo-v-smolenske-i-ego-imeniny/",
+      "source": "https://smolensk.vet-centre.ru/stock/rezhim-raboty-vetcentra-bazylevskogo-v-smolenske-i-ego-imeniny/",
+      "title": "Филиалу «Смоленск» исполняется 2 года! Режим работы 17.04.21 — 18.04.21",
+      "date": "16.04.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/filialu-smolensk-ispolnyaetsya-2-goda-rezhim-raboty-1704-1804.jpg",
+      "heading": "Филиалу «Смоленск» исполняется 2 года! Режим работы 17.04.21 — 18.04.21"
+    },
+    {
+      "url": "/stock/priem-bazylevskogo-a-a-v-smolenske/",
+      "source": "https://smolensk.vet-centre.ru/stock/priem-bazylevskogo-a-a-v-smolenske/",
+      "title": "ВАЖНАЯ ИНФОРМАЦИЯ для жителей Смоленска!",
+      "date": "14.04.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/vazhnaya-informaciya-dlya-zhiteley-smolenska.jpg",
+      "heading": "ВАЖНАЯ ИНФОРМАЦИЯ для жителей Смоленска!"
+    },
+    {
+      "url": "/stock/izmenenie-rezhima-raboty-vetcentra-bazylevskogo-v-smolenske/",
+      "source": "https://smolensk.vet-centre.ru/stock/izmenenie-rezhima-raboty-vetcentra-bazylevskogo-v-smolenske/",
+      "title": "Изменение режима работы Филиала «Смоленск» 17.04.21 — 18.04.21",
+      "date": "13.04.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/veterinar-osmatrivaet-taksu.png",
+      "heading": "Изменение режима работы Филиала «Смоленск» 17.04.21 — 18.04.21"
+    },
+    {
+      "url": "/stock/den-sterilizacii-i-kastracii-2021/",
+      "source": "https://smolensk.vet-centre.ru/stock/den-sterilizacii-i-kastracii-2021/",
+      "title": "Всемирный день стерилизации и кастрации животных 2021",
+      "date": "16.02.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/vsemirnyy-den-sterilizacii-i-kastracii-zhivotnyh-folder1-1.jpg",
+      "heading": "Всемирный день стерилизации и кастрации животных 2021"
+    },
+    {
+      "url": "/stock/prazdnichnyy-rezhim-raboty/",
+      "source": "https://smolensk.vet-centre.ru/stock/prazdnichnyy-rezhim-raboty/",
+      "title": "Праздничный режим работы",
+      "date": "23.12.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/prazdnichnyy-rezhim-raboty.jpg"
+    },
+    {
+      "url": "/stock/v-filiale-smolensk-priem-vedet-glavnyy-vrach-bazylevskiy-aleksey-aleksandrovich/",
+      "source": "https://smolensk.vet-centre.ru/stock/v-filiale-smolensk-priem-vedet-glavnyy-vrach-bazylevskiy-aleksey-aleksandrovich/",
+      "title": "6-7 ноября в филиале Смоленск прием ведет Алексей Базылевский",
+      "date": "05.11.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/6-7-noyabrya-v-filiale-smolensk-priem-vedet-aleksey-bazylevskiy.jpg",
+      "heading": "6-7 ноября в филиале Смоленск прием ведет Алексей Базылевский"
+    },
+    {
+      "url": "/stock/proshlo-prakticheskoe-zanyatie-shkoly-pet-klab/",
+      "source": "https://smolensk.vet-centre.ru/stock/proshlo-prakticheskoe-zanyatie-shkoly-pet-klab/",
+      "title": "Прошло практическое занятие школы «Пет клаб»",
+      "date": "04.08.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/proshlo-prakticheskoe-zanyatie-shkoly-pet-klab.jpg",
+      "heading": "Прошло практическое занятие школы «Пет клаб»"
+    },
+    {
+      "url": "/stock/specialnye-martovskie-predlozheniya/",
+      "source": "https://smolensk.vet-centre.ru/stock/specialnye-martovskie-predlozheniya/",
+      "title": "Специальные мартовские предложения",
+      "date": "09.03.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/specialnye-martovskie-predlozheniya.jpg",
+      "heading": "Специальные мартовские предложения"
+    },
+    {
+      "url": "/stock/26-27-oktyabrya-na-baze-akademii-moskovskogo-zooparka/",
+      "source": "https://smolensk.vet-centre.ru/stock/26-27-oktyabrya-na-baze-akademii-moskovskogo-zooparka/",
+      "title": "26-27 октября на базе Академии Московского зоопарка",
+      "date": "25.10.2019",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/26-27-oktyabrya-na-baze-akademii-moskovskogo-zooparka.jpg",
+      "heading": "26-27 октября на базе Академии Московского зоопарка"
+    }
+  ],
+  "news": [
+    {
+      "url": "https://vet-centre.ru/news/gipoallergennye-porody-sobak/",
+      "source": "https://vet-centre.ru/news/gipoallergennye-porody-sobak/",
+      "title": "Гипоаллергенные породы собак: полный гид по выбору, уходу и содержанию",
+      "date": "14.07.2026",
+      "imageUrl": "",
+      "image": "/assets/article-gipoallergennye-porody-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/v-kakom-vozraste-kastriruyut-kotov/",
+      "source": "https://vet-centre.ru/news/v-kakom-vozraste-kastriruyut-kotov/",
+      "title": "В каком возрасте лучше кастрировать кота: полное руководство для владельцев",
+      "date": "07.07.2026",
+      "imageUrl": "",
+      "image": "/assets/article-v-kakom-vozraste-kastriruyut-kotov.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/porody-sobak-s-dlinnymi-ushami/",
+      "source": "https://vet-centre.ru/news/porody-sobak-s-dlinnymi-ushami/",
+      "title": "Породы собак с длинными ушами: висячие и стоячие",
+      "date": "02.07.2026",
+      "imageUrl": "",
+      "image": "/assets/article-porody-sobak-s-dlinnymi-ushami.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/raznovidnosti-porod-sobak-pincher/",
+      "source": "https://vet-centre.ru/news/raznovidnosti-porod-sobak-pincher/",
+      "title": "Все разновидности пород собак пинчер: полный обзор с фото и описанием",
+      "date": "30.06.2026",
+      "imageUrl": "",
+      "image": "/assets/article-raznovidnosti-porod-sobak-pincher.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/nemeckiy-yagdterer/",
+      "source": "https://vet-centre.ru/news/nemeckiy-yagdterer/",
+      "title": "Немецкий ягдтерьер",
+      "date": "11.06.2026",
+      "imageUrl": "",
+      "image": "/assets/article-nemeckiy-yagdterer.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/borzye-sobaki/",
+      "source": "https://vet-centre.ru/news/borzye-sobaki/",
+      "title": "Борзые собаки: полный гид по породам с фото, названиями и характеристиками",
+      "date": "09.06.2026",
+      "imageUrl": "",
+      "image": "/assets/article-borzye-sobaki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/sobaki-volki/",
+      "source": "https://vet-centre.ru/news/sobaki-volki/",
+      "title": "Собаки-волки: породы собак, похожие на волков",
+      "date": "22.04.2026",
+      "imageUrl": "",
+      "image": "/assets/article-sobaki-volki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/o-chyom-dumaet-sobaka/",
+      "source": "https://vet-centre.ru/news/o-chyom-dumaet-sobaka/",
+      "title": "О чём думает собака?",
+      "date": "17.04.2026",
+      "imageUrl": "",
+      "image": "/assets/article-o-chyom-dumaet-sobaka.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kosoglazie-u-kotov-i-koshek/",
+      "source": "https://vet-centre.ru/news/kosoglazie-u-kotov-i-koshek/",
+      "title": "Косоглазие у кошек: причины и лечение",
+      "date": "01.04.2026",
+      "imageUrl": "",
+      "image": "/assets/article-kosoglazie-u-kotov-i-koshek.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-vybrat-osheynik/",
+      "source": "https://vet-centre.ru/news/kak-vybrat-osheynik/",
+      "title": "Как правильно подобрать ошейник для собаки?",
+      "date": "26.03.2026",
+      "imageUrl": "",
+      "image": "/assets/article-kak-vybrat-osheynik.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-podobrat-zashchitnyy-vorotnik/",
+      "source": "https://vet-centre.ru/news/kak-podobrat-zashchitnyy-vorotnik/",
+      "title": "Защитный воротник для кошек: как подобрать и когда он нужен?",
+      "date": "04.02.2026",
+      "imageUrl": "",
+      "image": "/assets/article-kak-podobrat-zashchitnyy-vorotnik.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/grinder-dlya-sobak/",
+      "source": "https://vet-centre.ru/news/grinder-dlya-sobak/",
+      "title": "Что такое гриндер для собак?",
+      "date": "16.01.2026",
+      "imageUrl": "",
+      "image": "/assets/article-grinder-dlya-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/endometrit-u-sobak/",
+      "source": "https://vet-centre.ru/news/endometrit-u-sobak/",
+      "title": "Что такое эндометрит у собак?",
+      "date": "08.01.2026",
+      "imageUrl": "",
+      "image": "/assets/article-endometrit-u-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/pochemu-koshka-ili-kot-postoyanno-prosit-est/",
+      "source": "https://vet-centre.ru/news/pochemu-koshka-ili-kot-postoyanno-prosit-est/",
+      "title": "Почему кошка просит есть, даже если не голодна?",
+      "date": "17.12.2025",
+      "imageUrl": "",
+      "image": "/assets/article-pochemu-koshka-ili-kot-postoyanno-prosit-est.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/pozhilye-domashnie-zhivotnye-osobennosti-uhoda/",
+      "source": "https://vet-centre.ru/news/pozhilye-domashnie-zhivotnye-osobennosti-uhoda/",
+      "title": "Почему пожилым питомцам нужно особое внимание?",
+      "date": "05.12.2025",
+      "imageUrl": "",
+      "image": "/assets/article-pozhilye-domashnie-zhivotnye-osobennosti-uhoda.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/esli-pitomec-boitsya-gromkih-zvukov/",
+      "source": "https://vet-centre.ru/news/esli-pitomec-boitsya-gromkih-zvukov/",
+      "title": "Почему питомцы боятся громких звуков?",
+      "date": "24.10.2025",
+      "imageUrl": "",
+      "image": "/assets/article-esli-pitomec-boitsya-gromkih-zvukov.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vazhnost-fizicheskoy-aktivnosti-dlya-zdorovya-pitomca/",
+      "source": "https://vet-centre.ru/news/vazhnost-fizicheskoy-aktivnosti-dlya-zdorovya-pitomca/",
+      "title": "Важность физической активности для здоровья домашних животных",
+      "date": "07.10.2025",
+      "imageUrl": "",
+      "image": "/assets/article-vazhnost-fizicheskoy-aktivnosti-dlya-zdorovya-pitomca.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-vybrat-pravilnuyu-perenosku-dlya-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/kak-vybrat-pravilnuyu-perenosku-dlya-zhivotnyh/",
+      "title": "Как правильно выбрать переноску для питомца?",
+      "date": "24.09.2025",
+      "imageUrl": "",
+      "image": "/assets/article-kak-vybrat-pravilnuyu-perenosku-dlya-zhivotnyh.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kyorung-sobak/",
+      "source": "https://vet-centre.ru/news/kyorung-sobak/",
+      "title": "Что такое кёрунг собак и для чего он нужен?",
+      "date": "06.08.2025",
+      "imageUrl": "",
+      "image": "/assets/article-kyorung-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/gipotireoz-u-koshki/",
+      "source": "https://vet-centre.ru/news/gipotireoz-u-koshki/",
+      "title": "Что такое гипотиреоз?",
+      "date": "06.08.2025",
+      "imageUrl": "",
+      "image": "/assets/article-gipotireoz-u-koshki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/piodermiya-u-sobak/",
+      "source": "https://vet-centre.ru/news/piodermiya-u-sobak/",
+      "title": "Что такое пиодермия",
+      "date": "18.06.2025",
+      "imageUrl": "",
+      "image": "/assets/article-piodermiya-u-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/lipoma-u-sobaki/",
+      "source": "https://vet-centre.ru/news/lipoma-u-sobaki/",
+      "title": "Липома или жировик у собаки: всё, что нужно знать владельцу",
+      "date": "17.06.2025",
+      "imageUrl": "",
+      "image": "/assets/article-lipoma-u-sobaki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/prostuda-u-sobak/",
+      "source": "https://vet-centre.ru/news/prostuda-u-sobak/",
+      "title": "Может ли собака простудиться?",
+      "date": "03.04.2025",
+      "imageUrl": "",
+      "image": "/assets/article-prostuda-u-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/koliki-u-sobak/",
+      "source": "https://vet-centre.ru/news/koliki-u-sobak/",
+      "title": "Что такое колики у собак",
+      "date": "03.04.2025",
+      "imageUrl": "",
+      "image": "/assets/article-koliki-u-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/perhot-u-sobaki/",
+      "source": "https://vet-centre.ru/news/perhot-u-sobaki/",
+      "title": "Что из себя представляет перхоть у собак?",
+      "date": "13.02.2025",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder5/02/perhot-u-sobaki.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/rvota-u-koshek/",
+      "source": "https://vet-centre.ru/news/rvota-u-koshek/",
+      "title": "Тошнота у кошки, кота или котёнка",
+      "date": "16.12.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/12/koshka-s-tostom-na-golove.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/suhoy-nos-u-sobaki/",
+      "source": "https://vet-centre.ru/news/suhoy-nos-u-sobaki/",
+      "title": "Сухой нос у собаки",
+      "date": "16.12.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/12/sobaka-podsmatrivaet.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vidy-buldogov-s-fotografiyami-i-nazvaniyami/",
+      "source": "https://vet-centre.ru/news/vidy-buldogov-s-fotografiyami-i-nazvaniyami/",
+      "title": "Все разновидности бульдогов: фотографии, названия и описание",
+      "date": "01.11.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/11/buldog.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/porody-sobak-dlya-kvartiry/",
+      "source": "https://vet-centre.ru/news/porody-sobak-dlya-kvartiry/",
+      "title": "Лучшие собаки для квартиры: ТОП-72 пород",
+      "date": "11.10.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/10/tolpa-sobak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vidy-shpicev-s-fotografiyami-i-nazvaniyami/",
+      "source": "https://vet-centre.ru/news/vidy-shpicev-s-fotografiyami-i-nazvaniyami/",
+      "title": "Все виды шпицев: фото и описание",
+      "date": "18.09.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/09/belyy-shpic.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/porody-belyh-sobak/",
+      "source": "https://vet-centre.ru/news/porody-belyh-sobak/",
+      "title": "Белые собаки: большие, средние и маленькие породы",
+      "date": "26.08.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/08/belye-sobaki-oblozhka.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vidy-spanieley-s-fotografiyami-i-nazvaniyami/",
+      "source": "https://vet-centre.ru/news/vidy-spanieley-s-fotografiyami-i-nazvaniyami/",
+      "title": "Все виды спаниелей: характеристики и фото",
+      "date": "19.08.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/08/spanieli-oblozhka.jpg"
+    },
+    {
+      "url": "http://vet-centre.ru/news/porody-malenkix-sobak-obzor-i-osobennosti",
+      "source": "http://vet-centre.ru/news/porody-malenkix-sobak-obzor-i-osobennosti",
+      "title": "Породы маленьких собак: обзор и особенности",
+      "date": "17.07.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/07/oblozhka-1024x717-1.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/skolko-zhivet-sobaka/",
+      "source": "https://vet-centre.ru/news/skolko-zhivet-sobaka/",
+      "title": "Сколько лет живут собаки",
+      "date": "11.07.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/07/oblozhka.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/akne-u-koshek-prichiny-simptomy-i-lechenie/",
+      "source": "https://vet-centre.ru/news/akne-u-koshek-prichiny-simptomy-i-lechenie/",
+      "title": "Акне у кошек: причины, симптомы и лечение",
+      "date": "02.05.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/05/nablyudayushchiy-kot.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/strigushchiy-lishay-u-sobak-i-koshek/",
+      "source": "https://vet-centre.ru/news/strigushchiy-lishay-u-sobak-i-koshek/",
+      "title": "Стригущий лишай у собак и кошек",
+      "date": "12.03.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/03/strigushchiy-lishay-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/oblysenie-u-koshek/",
+      "source": "https://vet-centre.ru/news/oblysenie-u-koshek/",
+      "title": "Облысение у кошек: причины и лечение",
+      "date": "26.02.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/02/oblysenie-u-koshek.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/nepriyatnyy-zapah-izo-rta-u-pitomca/",
+      "source": "https://vet-centre.ru/news/nepriyatnyy-zapah-izo-rta-u-pitomca/",
+      "title": "Неприятный запах изо рта у питомца",
+      "date": "31.01.2024",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder4/01/nepriyatnyy-zapah-izo-rta-u-pitomca.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-izmerit-temperaturu-zhivotnomu/",
+      "source": "https://vet-centre.ru/news/kak-izmerit-temperaturu-zhivotnomu/",
+      "title": "Как измерить температуру питомцу?",
+      "date": "21.12.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/12/kak-izmerit-temperaturu-pitomcu.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/sobaka-chasto-dyshit-prichiny-i-pervaya-pomoshch/",
+      "source": "https://vet-centre.ru/news/sobaka-chasto-dyshit-prichiny-i-pervaya-pomoshch/",
+      "title": "Собака часто дышит: причины и первая помощь",
+      "date": "05.12.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/12/sobaka-chasto-dyshit.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/stomatit-u-koshek/",
+      "source": "https://vet-centre.ru/news/stomatit-u-koshek/",
+      "title": "Стоматит у кошек: причины, лечение и профилактика",
+      "date": "14.11.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/11/stomatit-u-koshek.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/lozhnaya-beremennost-u-sobaki/",
+      "source": "https://vet-centre.ru/news/lozhnaya-beremennost-u-sobaki/",
+      "title": "Ложная беременность у собаки",
+      "date": "19.10.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/10/lozhnaya-beremennost-u-sobaki.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/enterit-u-sobak/",
+      "source": "https://vet-centre.ru/news/enterit-u-sobak/",
+      "title": "Энтерит у собак",
+      "date": "17.09.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/enterit-u-sobak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/ushnoy-kleshch-u-sobaki/",
+      "source": "https://vet-centre.ru/news/ushnoy-kleshch-u-sobaki/",
+      "title": "Ушной клещ у собаки",
+      "date": "07.09.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/ushnoy-kleshch-u-sobaki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/yazvy-rogovicy-u-sobaki/",
+      "source": "https://vet-centre.ru/news/yazvy-rogovicy-u-sobaki/",
+      "title": "Язвы роговицы у собаки",
+      "date": "24.08.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/08/yazvy-rogovicy-u-sobaki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/infarkt-u-sobaki-prichiny-i-pervaya-pomoshch/",
+      "source": "https://vet-centre.ru/news/infarkt-u-sobaki-prichiny-i-pervaya-pomoshch/",
+      "title": "Инфаркт у собаки: причины и первая помощь",
+      "date": "09.08.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/08/infarkt-u-sobaki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/nederzhanie-mochi-u-kota-i-koshki-prichiny-i-lechenie/",
+      "source": "https://vet-centre.ru/news/nederzhanie-mochi-u-kota-i-koshki-prichiny-i-lechenie/",
+      "title": "Недержание мочи у кошки и кота: причины и лечение",
+      "date": "20.07.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/07/nederzhanie-mochi-u-kota-i-koshki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/glaukoma-u-sobak/",
+      "source": "https://vet-centre.ru/news/glaukoma-u-sobak/",
+      "title": "Глаукома у собак",
+      "date": "08.07.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/08/glaukoma-u-sobak.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/cistit-u-koshek-prichiny-simptomy-i-lechenie/",
+      "source": "https://vet-centre.ru/news/cistit-u-koshek-prichiny-simptomy-i-lechenie/",
+      "title": "Цистит у кошек: причины, симптомы и лечение",
+      "date": "15.06.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/08/cistit-u-kota.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/pochemu-u-koshki-slezyatsya-glaza/",
+      "source": "https://vet-centre.ru/news/pochemu-u-koshki-slezyatsya-glaza/",
+      "title": "Почему у кошки слезятся глаза?",
+      "date": "02.06.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/06/pochemu-u-koshki-slezyatsya-glaza.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-delayut-uzi-bryushnoy-polosti-sobake/",
+      "source": "https://vet-centre.ru/news/kak-delayut-uzi-bryushnoy-polosti-sobake/",
+      "title": "Как делают УЗИ брюшной полости собаке?",
+      "date": "17.05.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/05/kak-i-zachem-delayut-uzi-sobake.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kakie-analizy-nuzhno-sdat-kotyonku/",
+      "source": "https://vet-centre.ru/news/kakie-analizy-nuzhno-sdat-kotyonku/",
+      "title": "Какие анализы нужно сдать котёнку",
+      "date": "04.05.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/05/kakie-analizu-nuzhno-sdavat-kotyonku.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/sindrom-suhogo-glaza-u-sobak/",
+      "source": "https://vet-centre.ru/news/sindrom-suhogo-glaza-u-sobak/",
+      "title": "Синдром сухого глаза у собак",
+      "date": "20.04.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/sindrom-suhogo-glaza.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/dlya-chego-chipirovat-sobaku/",
+      "source": "https://vet-centre.ru/news/dlya-chego-chipirovat-sobaku/",
+      "title": "Зачем нужно чипировать собаку?",
+      "date": "11.04.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/04/glavnye-voprosy-o-chipirovanii-sobak-1.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/aritmiya-u-sobak/",
+      "source": "https://vet-centre.ru/news/aritmiya-u-sobak/",
+      "title": "Аритмия у собак: симптомы, лечение и профилактика",
+      "date": "31.03.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/aritmiya-u-sobak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/povyshennoe-slyunootdelenie-u-koshki/",
+      "source": "https://vet-centre.ru/news/povyshennoe-slyunootdelenie-u-koshki/",
+      "title": "Повышенное слюноотделение у кошки",
+      "date": "23.03.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/povyshennoe-slyunootdelenie-u-koshki-1.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/tremor-golovy-u-sobaki/",
+      "source": "https://vet-centre.ru/news/tremor-golovy-u-sobaki/",
+      "title": "Тремор головы у собаки",
+      "date": "16.03.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/tremor-golovy-u-sobaki.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-uspokoit-koshku/",
+      "source": "https://vet-centre.ru/news/kak-uspokoit-koshku/",
+      "title": "Как успокоить кошку в разных ситуациях",
+      "date": "09.03.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/kak-uspokoit-koshku.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/shchenok-v-dome-kak-podgotovitsya/",
+      "source": "https://vet-centre.ru/news/shchenok-v-dome-kak-podgotovitsya/",
+      "title": "Щенок в доме: как подготовиться?",
+      "date": "02.03.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/03/shchenok-v-dome.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/zdorove-horkov/",
+      "source": "https://vet-centre.ru/news/zdorove-horkov/",
+      "title": "Здоровье хорьков",
+      "date": "24.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/zdorove-horkov.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/osobennosti-pitaniya-koshek/",
+      "source": "https://vet-centre.ru/news/osobennosti-pitaniya-koshek/",
+      "title": "Особенности питания кошек",
+      "date": "15.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/osobennosti-pitaniya-koshek.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/u-pitomca-vypadaet-sherst/",
+      "source": "https://vet-centre.ru/news/u-pitomca-vypadaet-sherst/",
+      "title": "У питомца выпадает шерсть, что делать?",
+      "date": "09.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/u-pitomca-vypadaet-sherst.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/osobennosti-pitaniya-sobak/",
+      "source": "https://vet-centre.ru/news/osobennosti-pitaniya-sobak/",
+      "title": "Особенности питания собак",
+      "date": "03.02.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/02/osobennosti-pitaniya-sobak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/uhod-za-ushami-pitomca/",
+      "source": "https://vet-centre.ru/news/uhod-za-ushami-pitomca/",
+      "title": "Уход за ушами питомца",
+      "date": "23.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/uhod-za-ushami-pitomca.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/otravlenie-pitomca/",
+      "source": "https://vet-centre.ru/news/otravlenie-pitomca/",
+      "title": "Отравление питомца: как распознать и чем помочь?",
+      "date": "16.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/otravlenie-pitomca.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/bronhit-simptomy-i-lechenie/",
+      "source": "https://vet-centre.ru/news/bronhit-simptomy-i-lechenie/",
+      "title": "Бронхит: симптомы и лечение",
+      "date": "10.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/bronhit-u-zhivotnyh.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/giperaktivnost-sobak/",
+      "source": "https://vet-centre.ru/news/giperaktivnost-sobak/",
+      "title": "Гиперактивность собак: причины и коррекция поведения",
+      "date": "09.01.2023",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/01/polzno_znat_vts-Kopia.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/gruming/",
+      "source": "https://vet-centre.ru/news/gruming/",
+      "title": "Груминг",
+      "date": "27.12.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/chto-takoe-gruming-i-dlya-chego-nuzhen.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/shumnye-prazdniki-i-zhivotnye/",
+      "source": "https://vet-centre.ru/news/shumnye-prazdniki-i-zhivotnye/",
+      "title": "Шумные праздники и животные",
+      "date": "20.12.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/pitomcy-i-shumnye-prazdniki.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/gluhota-u-sobak/",
+      "source": "https://vet-centre.ru/news/gluhota-u-sobak/",
+      "title": "Глухота у собак",
+      "date": "13.12.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/gluhota-u-sobak-vrozhdennaya-i-priobretennaya.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/10-shagov-podgotovka-pitomca-k-zime/",
+      "source": "https://vet-centre.ru/news/10-shagov-podgotovka-pitomca-k-zime/",
+      "title": "Подготовка питомца к зиме",
+      "date": "12.12.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/08/10-shagov-podgotovka-pitomca-k-zime.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/pochemu-sobaka-gryzyot-veshchi-v-dome/",
+      "source": "https://vet-centre.ru/news/pochemu-sobaka-gryzyot-veshchi-v-dome/",
+      "title": "Почему собака грызёт вещи в доме",
+      "date": "06.12.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/pochemu-sobaka-gryzet-veshchi-v-dome.webp"
+    },
+    {
+      "url": "/news/kogda-nuzhno-obrashchatsya-k-vrachu-ekzotologu/",
+      "source": "https://smolensk.vet-centre.ru/news/kogda-nuzhno-obrashchatsya-k-vrachu-ekzotologu/",
+      "title": "Когда нужно обращаться к врачу-экзотологу",
+      "date": "30.11.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/kogda-nuzhno-obrashchatsya-k-vrachu-ekzotologu.webp",
+      "heading": "Когда нужно обращаться к врачу-экзотологу"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vitaminy-dlya-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/vitaminy-dlya-zhivotnyh/",
+      "title": "Витамины для животных",
+      "date": "28.11.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/Vitaminy_dlya_zhivotnykh.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/plevrit-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/plevrit-u-zhivotnyh/",
+      "title": "Плеврит у животных",
+      "date": "22.11.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/plevrit-u-zhivotnyh.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/diagnostika-i-lechenie-opuxoli-u-nyushi/",
+      "source": "https://vet-centre.ru/news/diagnostika-i-lechenie-opuxoli-u-nyushi/",
+      "title": "Диагностика и лечение опухоли у Нюши",
+      "date": "21.11.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/lechenie-sobaki-ot-opuholi.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/bolezni-zubov-u-gryzunov-i-zaycepodobnyh/",
+      "source": "https://vet-centre.ru/news/bolezni-zubov-u-gryzunov-i-zaycepodobnyh/",
+      "title": "Болезни зубов у грызунов и зайцеподобных",
+      "date": "14.11.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/zabolevaniya-zubov-u-gryzunov-i-zaycepodobnyh.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/yazva-zheludka-u-zhivotnogo/",
+      "source": "https://vet-centre.ru/news/yazva-zheludka-u-zhivotnogo/",
+      "title": "Язва желудка",
+      "date": "01.11.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/11/yazva-zheludka-u-pitomcev.webp"
+    },
+    {
+      "url": "https://spb.vet-centre.ru/news/vystavka-koshek-v-gostyah-u-saffi/",
+      "source": "https://spb.vet-centre.ru/news/vystavka-koshek-v-gostyah-u-saffi/",
+      "title": "Выставка кошек «В гостях у Саффи»",
+      "date": "29.10.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/vystavka-koshek.webp"
+    },
+    {
+      "url": "https://spb.vet-centre.ru/news/premiya-fontanka-top-10/",
+      "source": "https://spb.vet-centre.ru/news/premiya-fontanka-top-10/",
+      "title": "Ветеринарный центр в ТОП-10 премии «Признание и влияние»",
+      "date": "27.10.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/premiya-fontanka.webp"
+    },
+    {
+      "url": "https://spb.vet-centre.ru/news/vystavka-sobak-plemennyh-kinologicheskih-centrov/",
+      "source": "https://spb.vet-centre.ru/news/vystavka-sobak-plemennyh-kinologicheskih-centrov/",
+      "title": "Прошла выставка собак племенных кинологических центров «Невский Дебют» и «Олимп»",
+      "date": "25.10.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/vystavka-sobak-plemennyh-kinologicheskih-centrov.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/pitomec-proglotil-inorodnyy-predmet-chto-delat/",
+      "source": "https://vet-centre.ru/news/pitomec-proglotil-inorodnyy-predmet-chto-delat/",
+      "title": "Питомец проглотил инородный предмет: что делать?",
+      "date": "18.10.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/pitomec-proglotil-inorodnyy-predmet.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/gripp-u-sobak-mif-ili-realnost/",
+      "source": "https://vet-centre.ru/news/gripp-u-sobak-mif-ili-realnost/",
+      "title": "Грипп у собак",
+      "date": "07.10.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/gripp-u-sobak-mif-ili-realnost.webp"
+    },
+    {
+      "url": "https://vet-centre.ru/news/piroplazmoz-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/piroplazmoz-u-zhivotnyh/",
+      "title": "Опасность пироплазмоза у животных диагностика и лечение",
+      "date": "16.05.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/piroplazmoz-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/mochekamennaya-bolezn-mkb-koshek/",
+      "source": "https://vet-centre.ru/news/mochekamennaya-bolezn-mkb-koshek/",
+      "title": "Мочекаменная болезнь (МКБ) у кошек. Что это такое?",
+      "date": "11.05.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/mochekamennaya-bolezn-mkb-u-koshek.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/proshel-master-klass-po-regionarnoy-anestezii/",
+      "source": "https://vet-centre.ru/news/proshel-master-klass-po-regionarnoy-anestezii/",
+      "title": "Прошел мастер-класс по регионарной анестезии",
+      "date": "18.04.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/proshel-master-klass-po-regionarnoy-anestezii.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/razryv-peredney-krestoobraznoy-svyazki-kolennogo-sustava/",
+      "source": "https://vet-centre.ru/news/razryv-peredney-krestoobraznoy-svyazki-kolennogo-sustava/",
+      "title": "Лечение разрыва передней крестообразной связки коленного сустава",
+      "date": "15.04.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/lechenie-razryva-peredney-krestoobraznoy-svyazki-kolennogo-sustava.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/virusnyy-peritonit-i-koronavirusnaya-infekciya-u-koshek/",
+      "source": "https://vet-centre.ru/news/virusnyy-peritonit-i-koronavirusnaya-infekciya-u-koshek/",
+      "title": "Вирусный перитонит и коронавирусная инфекция",
+      "date": "13.04.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/virusnyy-peritonit-i-koronavirusnaya-infekciya.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/politravma/",
+      "source": "https://vet-centre.ru/news/politravma/",
+      "title": "Что такое политравма у животного?",
+      "date": "25.03.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/chto-takoe-politravma-u-zhivotnogo.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/chistka-zubov-domashnim-zhivotnym/",
+      "source": "https://vet-centre.ru/news/chistka-zubov-domashnim-zhivotnym/",
+      "title": "Регулярная гигиена полости рта — залог здоровья вашего питомца",
+      "date": "13.02.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/regulyarnaya-gigiena-polosti-rta.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/proptoz-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/proptoz-u-zhivotnyh/",
+      "title": "Проптоз у животных",
+      "date": "02.02.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/proptoz-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/respiratornyy-distress-sindrom/",
+      "source": "https://vet-centre.ru/news/respiratornyy-distress-sindrom/",
+      "title": "Респираторный дистресс-синдром и его причины",
+      "date": "20.01.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/respiratornyy-distress-sindrom-i-ego-prichiny.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/bolezni-glaz-sfinksov/",
+      "source": "https://vet-centre.ru/news/bolezni-glaz-sfinksov/",
+      "title": "Болезни глаз сфинксов",
+      "date": "07.01.2022",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/bolezni-glaz-sfinksov.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/koshki-pod-kapotom/",
+      "source": "https://vet-centre.ru/news/koshki-pod-kapotom/",
+      "title": "Осторожно, кошки под капотом",
+      "date": "31.12.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/ostorozhno-koshki-pod-kapotom.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-zashchitit-sobaku-ot-reagentov/",
+      "source": "https://vet-centre.ru/news/kak-zashchitit-sobaku-ot-reagentov/",
+      "title": "Как защитить собаку от реагентов?",
+      "date": "28.12.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/kak-zashchitit-sobaku-ot-reagentov.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/opasnosti-novogo-goda-dlya-koshek/",
+      "source": "https://vet-centre.ru/news/opasnosti-novogo-goda-dlya-koshek/",
+      "title": "Опасности Нового Года для кошек",
+      "date": "02.12.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/opasnosti-novogo-goda-dlya-koshek.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/endoskopiya-loshadi/",
+      "source": "https://vet-centre.ru/news/endoskopiya-loshadi/",
+      "title": "Эндоскопия лошади. Подозрение на неоплазию носовых ходов",
+      "date": "25.11.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/endoskopiya-loshadi-podozrenie-na-neoplaziyu-nosovyh-hodov.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-pomoch-svoemu-pitomcu-posle-operacii/",
+      "source": "https://vet-centre.ru/news/kak-pomoch-svoemu-pitomcu-posle-operacii/",
+      "title": "Как помочь своему питомцу после операции?",
+      "date": "22.11.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/kak-pomoch-svoemu-pitomcu-posle-operacii.jpg"
+    },
+    {
+      "url": "/news/komanda-bazylevskogo-na-nvc-2021/",
+      "source": "https://smolensk.vet-centre.ru/news/komanda-bazylevskogo-na-nvc-2021/",
+      "title": "Команда Базылевского на NVC-2021",
+      "date": "26.10.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/05/komanda-bazylevskogo-na-nvc-folder1.jpg",
+      "heading": "Команда Базылевского на NVC-2021"
+    },
+    {
+      "url": "https://vet-centre.ru/news/lechenie-zavorota-vek-u-kota-v-klinike-koshek/",
+      "source": "https://vet-centre.ru/news/lechenie-zavorota-vek-u-kota-v-klinike-koshek/",
+      "title": "Знакомьтесь, Порш! В Клинику Кошек попал котик с воспалёнными глазами",
+      "date": "19.10.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/lechenie-zavorota-vek-u-kota-v-klinike-koshek.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/intervyu-veterinarnogo-gerpetologa-nikolaeva-yaroslava/",
+      "source": "https://vet-centre.ru/news/intervyu-veterinarnogo-gerpetologa-nikolaeva-yaroslava/",
+      "title": "Интервью с ветеринарным герпетологом Николаевым Ярославом",
+      "date": "15.09.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/intervyu-s-veterinarnym-gerpetologom-nikolaevym.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/sohranit-zdorove-sobak-krupnyh-porod/",
+      "source": "https://vet-centre.ru/news/sohranit-zdorove-sobak-krupnyh-porod/",
+      "title": "Как сохранить здоровье собак крупных пород, от щенка до пожилой собаки",
+      "date": "28.08.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/kak-sohranit-zdorove-sobak-krupnyh-porod.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-sohranit-zdorove-malenkih-sobak/",
+      "source": "https://vet-centre.ru/news/kak-sohranit-zdorove-malenkih-sobak/",
+      "title": "Как сохранить здоровье маленьких собак, от щенка до пожилой собаки",
+      "date": "20.08.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/kak-sohranit-zdorove-sobak-malenkih-porod.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/pochemu-zhivotnoe-kashlyaet/",
+      "source": "https://vet-centre.ru/news/pochemu-zhivotnoe-kashlyaet/",
+      "title": "Почему животное кашляет? Общие причины и варианты лечения",
+      "date": "13.08.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/pochemu-zhivotnoe-kashlyaet.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/opuholi-golovnogo-mozga-u-koshek/",
+      "source": "https://vet-centre.ru/news/opuholi-golovnogo-mozga-u-koshek/",
+      "title": "Опухоли головного мозга у кошек — не всегда смертный приговор",
+      "date": "07.08.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/opuholi-golovnogo-mozga-u-koshek.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/stoit-li-kastrirovat-kriptorhov/",
+      "source": "https://vet-centre.ru/news/stoit-li-kastrirovat-kriptorhov/",
+      "title": "Стоит ли кастрировать крипторхов?",
+      "date": "26.07.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/stoit-li-kastrirovat-kriptorhov.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/8-rasprostranennyh-problem-so-zreniem-u-sobak/",
+      "source": "https://vet-centre.ru/news/8-rasprostranennyh-problem-so-zreniem-u-sobak/",
+      "title": "8 распространенных проблем со зрением у собак",
+      "date": "19.07.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/8-rasprostranennyh-problem-so-zreniem-u-sobak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/5-rasprostranennyh-zabolevaniy-u-kotyat/",
+      "source": "https://vet-centre.ru/news/5-rasprostranennyh-zabolevaniy-u-kotyat/",
+      "title": "5 распространенных заболеваний у котят",
+      "date": "12.07.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/5-rasprostranennyh-zabolevaniy-u-kotyat.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/6-rasprostranennyx-zabolevanij-u-shhenkov/",
+      "source": "https://vet-centre.ru/news/6-rasprostranennyx-zabolevanij-u-shhenkov/",
+      "title": "6 распространенных заболеваний у щенков",
+      "date": "05.07.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/6-rasprostranennyh-zabolevaniy-u-shchenkov.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/dispanserizaciya-domashnih-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/dispanserizaciya-domashnih-zhivotnyh/",
+      "title": "Диспансеризация домашних животных",
+      "date": "02.06.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/dispanserizaciya-domashnih-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/otit-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/otit-u-zhivotnyh/",
+      "title": "Отит. Казалось бы такой частый и простой диагноз. Так ли это?",
+      "date": "09.04.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/otit-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/obratnoe-chihanie-u-sobak-i-koshek/",
+      "source": "https://vet-centre.ru/news/obratnoe-chihanie-u-sobak-i-koshek/",
+      "title": "Обратное чихание: это нормально?",
+      "date": "02.04.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/obratnoe-chihanie-eto-normalno.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/6-faktov-o-glazah-sobaki/",
+      "source": "https://vet-centre.ru/news/6-faktov-o-glazah-sobaki/",
+      "title": "6 фактов о глазах собаки",
+      "date": "24.03.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/6-faktov-o-glazah-sobaki.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/stress-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/stress-u-zhivotnyh/",
+      "title": "Стресс у животных",
+      "date": "16.03.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/stress-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kontrol-kachestva-v-laboratorii/",
+      "source": "https://vet-centre.ru/news/kontrol-kachestva-v-laboratorii/",
+      "title": "Что же значит контроль качества в лаборатории?",
+      "date": "12.03.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/chto-zhe-znachit-kontrol-kachestva-v-laboratorii.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/rvota-u-sobak/",
+      "source": "https://vet-centre.ru/news/rvota-u-sobak/",
+      "title": "Рвота у собак: симптомы, диагностика и лечение",
+      "date": "13.01.2021",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/rvota-u-sobak-simptomy-diagnostika-i-lechenie.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/slozhnosti-v-rabote-veterinarnogo-vracha/",
+      "source": "https://vet-centre.ru/news/slozhnosti-v-rabote-veterinarnogo-vracha/",
+      "title": "Сложности в работе ветеринарного врача",
+      "date": "23.12.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/slozhnosti-v-rabote-veterinarnogo-vracha.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/mazok-krovi-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/mazok-krovi-u-zhivotnyh/",
+      "title": "Мазок крови. Картина на стеклянном холсте",
+      "date": "15.12.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/mazok-krovi-kartina-na-steklyannom-holste.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/trombocity-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/trombocity-u-zhivotnyh/",
+      "title": "Что такое тромбоциты?",
+      "date": "25.11.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/chto-takoe-trombocity.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/norma-v-analizah-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/norma-v-analizah-zhivotnyh/",
+      "title": "Референтный интервал",
+      "date": "19.11.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/referentnyy-interval.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vyazka-beremennost-i-rody-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/vyazka-beremennost-i-rody-u-zhivotnyh/",
+      "title": "Вязка, беременность и роды у животных",
+      "date": "06.11.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/vyazka-beremennost-i-rody-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/eritrocitarnye-indeksy/",
+      "source": "https://vet-centre.ru/news/eritrocitarnye-indeksy/",
+      "title": "Общий анализ крови. Эритроцитарные индексы",
+      "date": "14.09.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/eritrocitarnye-indeksy.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/immunnyy-status-reptiliy/",
+      "source": "https://vet-centre.ru/news/immunnyy-status-reptiliy/",
+      "title": "Иммунный статус рептилий",
+      "date": "31.08.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/immunnyy-status-reptiliy.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/pochemu-cheshetsya-sobaka-ili-kot/",
+      "source": "https://vet-centre.ru/news/pochemu-cheshetsya-sobaka-ili-kot/",
+      "title": "Почему животные чешутся? Зуд у животных",
+      "date": "26.08.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/pochemu-zhivotnye-cheshutsya-zud-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/stress-i-otvet-gormonov-reptiliy/",
+      "source": "https://vet-centre.ru/news/stress-i-otvet-gormonov-reptiliy/",
+      "title": "Стресс и ответ гормонов рептилий",
+      "date": "18.08.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/stress-i-otvet-gormonov-reptiliy.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/obshchiy-analiz-krovi-eritrocity/",
+      "source": "https://vet-centre.ru/news/obshchiy-analiz-krovi-eritrocity/",
+      "title": "Общий анализ крови (ОАК). Эритроциты",
+      "date": "11.08.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/obshchiy-analiz-krovi-oak-eritrocity-.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/ukusy-nasekomyh-u-zhivotnyh/",
+      "source": "https://vet-centre.ru/news/ukusy-nasekomyh-u-zhivotnyh/",
+      "title": "Укусы насекомых у домашних животных",
+      "date": "06.08.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/ukusy-nasekomyh-u-domashnih-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/chernovikobshchiy-analiz-krovi-leykocity-chast-2/",
+      "source": "https://vet-centre.ru/news/chernovikobshchiy-analiz-krovi-leykocity-chast-2/",
+      "title": "Общий анализ крови (ОАК). Лейкоциты (ч. 2)",
+      "date": "03.08.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/Oak3.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/obshchiy-analiz-krovi-leykocity/",
+      "source": "https://vet-centre.ru/news/obshchiy-analiz-krovi-leykocity/",
+      "title": "Общий анализ крови (ОАК). Лейкоциты",
+      "date": "30.07.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/obshchiy-analiz-krovi-oak-leykocity.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/obshchiy-analiz-krovi-u-zhivotnyh-chto-eto/",
+      "source": "https://vet-centre.ru/news/obshchiy-analiz-krovi-u-zhivotnyh-chto-eto/",
+      "title": "Общий анализ крови (ОАК). Что скрывает в себе кровь?",
+      "date": "29.07.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/obshchiy-analiz-krovi-oak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/perelivanie-krovi-u-zhivotnyx-vse-o-donorstve/",
+      "source": "https://vet-centre.ru/news/perelivanie-krovi-u-zhivotnyx-vse-o-donorstve/",
+      "title": "Переливание крови у животных. Все о донорстве",
+      "date": "01.07.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/perelivanie-krovi-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/podgotovka-ptic-k-poseshcheniyu-vetkliniki/",
+      "source": "https://vet-centre.ru/news/podgotovka-ptic-k-poseshcheniyu-vetkliniki/",
+      "title": "Как подготовить питомца к поездке в клинику",
+      "date": "25.05.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/kak-podgotovit-pitomca-k-poezdke-v-kliniku.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/intervyu-veterinarnogo-stomatologa-tumas-nadezhdy/",
+      "source": "https://vet-centre.ru/news/intervyu-veterinarnogo-stomatologa-tumas-nadezhdy/",
+      "title": "Интервью с ветеринарным стоматологом Тумас Надеждой",
+      "date": "16.04.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/intervyu-s-veterinarnym-stomatologom-nadezhdoy-tumas.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/uxod-za-zhivotnymi-posle-kastracii-i-sterilizacii/",
+      "source": "https://vet-centre.ru/news/uxod-za-zhivotnymi-posle-kastracii-i-sterilizacii/",
+      "title": "Уход за животными после кастрации и стерилизации",
+      "date": "14.04.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/uhod-za-zhivotnymi-posle-kastracii-i-sterilizacii.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/koronavirus-i-zhivotnye/",
+      "source": "https://vet-centre.ru/news/koronavirus-i-zhivotnye/",
+      "title": "Животные и коронавирусная болезнь 2019 года (COVID-19)",
+      "date": "17.03.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/koronavirus-u-zhivotnyh.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vetcamp-2020/",
+      "source": "https://vet-centre.ru/news/vetcamp-2020/",
+      "title": "VETCAMP 2020",
+      "date": "24.02.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/vetcamp-folder0.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/vsemirnyj-den-sterilizacii-i-kastracii/",
+      "source": "https://vet-centre.ru/news/vsemirnyj-den-sterilizacii-i-kastracii/",
+      "title": "Всемирный день стерилизации и кастрации домашних животных",
+      "date": "19.02.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/spaydat.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/luchshie-veterinarnye-kliniki-sankt-peterburga/",
+      "source": "https://vet-centre.ru/news/luchshie-veterinarnye-kliniki-sankt-peterburga/",
+      "title": "Лучшие ветеринарные клиники Санкт-Петербурга",
+      "date": "18.02.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/luchshie-veterinarnye-kliniki-spb.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/intervyu-veterinarnogo-oftalmologa-ivlievoy-galiny/",
+      "source": "https://vet-centre.ru/news/intervyu-veterinarnogo-oftalmologa-ivlievoy-galiny/",
+      "title": "Интервью с ветеринарным офтальмологом Ивлиевой Галиной",
+      "date": "03.02.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/intervyu-s-veterinarnym-oftalmologom-ivlievoy-galinoy.png"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-davat-lekarstvo-zhivotnym/",
+      "source": "https://vet-centre.ru/news/kak-davat-lekarstvo-zhivotnym/",
+      "title": "Как дать лекарство кошке, собаке и прочим животным",
+      "date": "28.01.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/kak-pravilno-davat-lekarstvo-zhivitnomu.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/istoriya-iz-nashego-centra-v-g-vitebsk/",
+      "source": "https://vet-centre.ru/news/istoriya-iz-nashego-centra-v-g-vitebsk/",
+      "title": "История из нашего филиала в Беларуси",
+      "date": "12.01.2020",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/istoriya-iz-nashego-filiala.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/intervyu-s-veterinarnym-dermatologom-cheslavoy-branko/",
+      "source": "https://vet-centre.ru/news/intervyu-s-veterinarnym-dermatologom-cheslavoy-branko/",
+      "title": "Интервью с ветеринарным дерматологом Чеславой Бранько",
+      "date": "10.12.2019",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/intervyu-s-veterinarnym-dermatologom-cheslavoy-branko.png"
+    },
+    {
+      "url": "https://vet-centre.ru/news/8-vazhnyx-voprosov-endokrinologu-o-saxarnom-diabete-u-zhivotnyx/",
+      "source": "https://vet-centre.ru/news/8-vazhnyx-voprosov-endokrinologu-o-saxarnom-diabete-u-zhivotnyx/",
+      "title": "8 важных вопросов эндокринологу о сахарном диабете у животных",
+      "date": "29.10.2019",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/8-vazhnyh-voprosov-endokrinologu.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/10-voprosov-vrachu-dermatologu-ruslanu-kochkinu/",
+      "source": "https://vet-centre.ru/news/10-voprosov-vrachu-dermatologu-ruslanu-kochkinu/",
+      "title": "10 вопросов врачу-дерматологу Руслану Кочкину",
+      "date": "03.09.2019",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/10-voprosov-vrachu-dermatologu.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/15-voprosov-vrachu-onkologu-dmitriyu-krasnopyorovu/",
+      "source": "https://vet-centre.ru/news/15-voprosov-vrachu-onkologu-dmitriyu-krasnopyorovu/",
+      "title": "15 вопросов врачу-онкологу Дмитрию Краснопёрову",
+      "date": "01.07.2019",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/15-voprosov-vrachu-onkologu.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/smolenskij-brilliant-9-june/",
+      "source": "https://vet-centre.ru/news/smolenskij-brilliant-9-june/",
+      "title": "Ветцентр доктора Базылевского партнёр выставки Смоленский бриллиант",
+      "date": "10.06.2019",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/vystavka-sobak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/exokardiografiya-uzi-serdca-exokg/",
+      "source": "https://vet-centre.ru/news/exokardiografiya-uzi-serdca-exokg/",
+      "title": "Эхокардиография (УЗИ сердца, ЭхоКГ)",
+      "date": "19.09.2018",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/ehokardiografiya-uzi-serdca-ehokg.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/kak-uberech-sobaku-ot-peregreva/",
+      "source": "https://vet-centre.ru/news/kak-uberech-sobaku-ot-peregreva/",
+      "title": "Как уберечь собаку от перегрева?",
+      "date": "07.06.2018",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/kak-uberech-sobaku-ot-peregreva.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/smertelno-opasnye-rasteniya/",
+      "source": "https://vet-centre.ru/news/smertelno-opasnye-rasteniya/",
+      "title": "Смертельно опасные растения",
+      "date": "22.05.2018",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/smertelno-opasnye-rasteniya.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/intervyu-s-odnim-iz-vedushhix-specialistov-veterinarnogo-centra-doktora-bazylevskogo-a-a-vitebskij-filial/",
+      "source": "https://vet-centre.ru/news/intervyu-s-odnim-iz-vedushhix-specialistov-veterinarnogo-centra-doktora-bazylevskogo-a-a-vitebskij-filial/",
+      "title": "Врач-онколог о раке животных",
+      "date": "31.03.2018",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/veterinarnyy-vrach-onkolog.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/rak-molochnoj-zhelezy-u-koshek-i-sobak/",
+      "source": "https://vet-centre.ru/news/rak-molochnoj-zhelezy-u-koshek-i-sobak/",
+      "title": "Рак молочной железы у кошек и собак",
+      "date": "12.12.2017",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folde17/12/rak-molochnoy-zhelezy-u-koshek-i-sobak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/poliuriya-i-polidipsiya/",
+      "source": "https://vet-centre.ru/news/poliuriya-i-polidipsiya/",
+      "title": "Полиурия и полидипсия",
+      "date": "31.01.2017",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/poliuriya-i-polidipsiya.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/displaziya-tazobedrennyx-sustavov/",
+      "source": "https://vet-centre.ru/news/displaziya-tazobedrennyx-sustavov/",
+      "title": "Дисплазия тазобедренных суставов",
+      "date": "18.10.2016",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/displaziya-tazobedrennyh-sustavov.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/klinicheskoe-znachenie-pokazatelej-oak/",
+      "source": "https://vet-centre.ru/news/klinicheskoe-znachenie-pokazatelej-oak/",
+      "title": "Клиническое значение показателей ОАК",
+      "date": "18.09.2016",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder2/12/klinicheskoe-znachenie-pokazateley-oak.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/veterenary-shcool/",
+      "source": "https://vet-centre.ru/news/veterenary-shcool/",
+      "title": "Запуск уникального проекта под названием: «Ветеринарная школа»",
+      "date": "22.08.2016",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/stetoskop.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/ophthalmology-seminar/",
+      "source": "https://vet-centre.ru/news/ophthalmology-seminar/",
+      "title": "Семинар на тему «Базовая кардиология» состоится 28-29 ноября",
+      "date": "19.08.2016",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/seryy-kot.jpg"
+    },
+    {
+      "url": "https://vet-centre.ru/news/cardiology-seminar/",
+      "source": "https://vet-centre.ru/news/cardiology-seminar/",
+      "title": "28-29 ноября прошёл семинар и мк на тему «Базовая Кардиология»",
+      "date": "17.08.2016",
+      "imageUrl": "https://smolensk.vet-centre.ru/wp-content/uploads/folder3/09/izobrazhenie-serdca.jpg"
+    }
+  ],
+  "price": [
+    {
+      "title": "Анестезия",
+      "rows": [
+        {
+          "name": "Анестезиологическое сопровождение 1 кат.",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Анестезиологическое сопровождение 2 кат.",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Анестезиологическое сопровождение 3 кат.",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Анестезиологическое сопровождение 4 кат.",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Анестезиологическое сопровождение 5 кат.",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Анестезиологическое сопровождение экзотов",
+          "cost": "1000-4000 руб."
+        },
+        {
+          "name": "Анестезия эпидуральная",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Интубация",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Проводниковая анестезия",
+          "cost": "500 руб."
+        }
+      ]
+    },
+    {
+      "title": "Вакцинация, чипирование",
+      "rows": [
+        {
+          "name": "Чипирование. Постановка электронного чипа животному. Регистрация животного в базе данных ANIMAL ID",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Мультикан — 4 (Россия) Вакцина против чумы, аденовирусных инфекций, парвовирусного и коронавирусного энтеритов для собак",
+          "cost": "1300 руб."
+        },
+        {
+          "name": "Мультикан — 6 (Россия) Вакцина против чумы, аденовирусных инфекций, парвовирусного и коронавирусного энтеритов и лептоспироза для собак",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Мультикан — 8 (Россия) Вакцина против чумы, аденовирусных инфекций, парвовирусного и коронавирусного энтеритов, лептоспироза и бешенства для собак",
+          "cost": "2200 руб."
+        },
+        {
+          "name": "Мультифел — 4 (Россия) Вакцина против панлейкопении, ринотрахеита, калицивирусной инфекции и хламидиоза для кошек",
+          "cost": "2200 руб."
+        },
+        {
+          "name": "Фелоцел (США) Вакцина против вирусного ринотрахеита, калицивирусной инфекции, панлейкопении и хламидиоза кошек",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Вакцина для кроликов (1 амп)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Рабифел (Россия) Вакцина против бешенства кошек",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Рабикс (Россия) Вакцина против бешенства собак",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Биокан DHPPI + L (Чехия) Вакцина против чумы, аденовироза, инфекционного гепатита, парвовироза, парагриппа и лептоспироза для собак",
+          "cost": "— руб."
+        },
+        {
+          "name": "Биокан DHPPI + LR (Чехия) Вакцина против чумы, аденовироза, инфекционного гепатита, парвовироза, парагриппа, лептоспироза и бешенства для собак",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Биокан LR (Чехия) Вакцина для профилактики лептоспироза и бешенства собак",
+          "cost": "— руб."
+        },
+        {
+          "name": "Биофел PCH (Чехия) Вакцина против панлейкопении, калицивирусной и герпесвирусной инфекции и бешенства для кошек",
+          "cost": "— руб."
+        },
+        {
+          "name": "Биофел PCHR (Чехия) Вакцина против панлейкопении, калицивирусной, герпесвирусной инфекций и бешенства для кошек",
+          "cost": "3000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Визуальная диагностика",
+      "rows": [
+        {
+          "name": "Описание рентгенограммы",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Диагностическое исследование на дисплазию ЛС (без стоимости анестезии и препаратов)",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Диагностическое исследование на дисплазию ТБС (без стоимости анестезии и препаратов)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Диагностическое контрастное исследование Урография (без стоимости контрастного вещества)",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Рентген (стационар)",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Рентген-исследование ЖКТ (без стоимости контрастного вещества)",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Рентген-исследование 1 снимок",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Рентген-исследование до 3-х изображений для всех",
+          "cost": "1800 руб."
+        },
+        {
+          "name": "Миелография (окципитальная или люмбальная) — кошка, собака до 10 кг.",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Миелография (окципитальная или люмбальная) — собака до 25 кг.",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Миелография (окципитальная или люмбальная) — собака до 40 кг.",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Миелография (окципитальная или люмбальная) собака свыше 40 кг.",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Цистография (негативная, с учетом стоимости снимков и постановки уретрального катетера)",
+          "cost": "2800 руб."
+        },
+        {
+          "name": "МРТ одного отдела (с анест. сопровождением и расшифровкой) *Цена не зависит от веса животного, в цену входят расходники и препараты для седации",
+          "cost": "15000 руб."
+        },
+        {
+          "name": "МРТ одного отдела (с анест. сопровождением, расшифровкой, контрастом) *Цена не зависит от веса животного, в цену входят расходники и препараты для седации",
+          "cost": "17000 руб."
+        },
+        {
+          "name": "МРТ (без стоимости анест. сопровождения и контрастного вещества)",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Описание МРТ",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Протокол AFAST",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Протокол TFAST",
+          "cost": "700 руб."
+        },
+        {
+          "name": "УЗИ — обзорное брюшной полости",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "УЗИ — максимальное брюшной полости",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "УЗИ — глазного яблока",
+          "cost": "500 руб."
+        },
+        {
+          "name": "УЗИ — грудной полости",
+          "cost": "1100 руб."
+        },
+        {
+          "name": "УЗИ — одной системы",
+          "cost": "1100 руб."
+        },
+        {
+          "name": "УЗИ — онкопоиск (осмотр внутренних органов на наличие новообразований)",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "УЗИ — определение беременности",
+          "cost": "800 руб."
+        },
+        {
+          "name": "УЗИ течения беременности (с 35 дня)",
+          "cost": "1400 руб."
+        },
+        {
+          "name": "УЗИ — сердца скрининг",
+          "cost": "800 руб."
+        },
+        {
+          "name": "УЗИ мочевыделительной системы",
+          "cost": "1100 руб."
+        },
+        {
+          "name": "УЗИ пищ.системы",
+          "cost": "1100 руб."
+        },
+        {
+          "name": "УЗИ репродуктивной системы",
+          "cost": "1100 руб."
+        },
+        {
+          "name": "УЗИ шеи",
+          "cost": "1200 руб."
+        },
+        {
+          "name": "УЗИ щитовидной железы/слюнных желез/лимфатических узлов/надпочечников/поджелудочной железы (один из вариантов)",
+          "cost": "900 руб."
+        },
+        {
+          "name": "УЗИ (одного органа)",
+          "cost": "600 руб."
+        }
+      ]
+    },
+    {
+      "title": "Груминг",
+      "rows": [
+        {
+          "name": "Чистка ушей кошка, грызуны, собака",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Стрижка кошек с купанием и седацией",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Санация параанальных желез",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Обработка глаз",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Стрижка когтей",
+          "cost": "300 руб."
+        }
+      ]
+    },
+    {
+      "title": "Кастрации, стерилизации",
+      "rows": [
+        {
+          "name": "Кастрация кобеля (плановая) до 10 кг.",
+          "cost": "6600 руб."
+        },
+        {
+          "name": "Кастрация кобеля (плановая) 10-20 кг.",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Кастрация кобеля (плановая) свыше 20 кг.",
+          "cost": "11800 руб."
+        },
+        {
+          "name": "Кастрация кота (плановая)",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Стерилизация кошки (плановая)",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Стерилизация суки (плановая) до 5 кг.",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Стерилизация суки (плановая) 5-10 кг.",
+          "cost": "8300 руб."
+        },
+        {
+          "name": "Стерилизация суки (плановая) 10-20 кг.",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Стерилизация суки (плановая) свыше 20 кг.",
+          "cost": "13000 руб."
+        },
+        {
+          "note": "Кастрация с патологией"
+        },
+        {
+          "name": "Кастрация кота с патологией (плановая)",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Кастрация/стерилизация кобеля/суки с патологией до 10 кг.",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Кастрация/стерилизация кобеля/суки с патологией 10-20 кг.",
+          "cost": "13000 руб."
+        },
+        {
+          "name": "Кастрация/стерилизация кобеля/суки с патологией свыше 20 кг.",
+          "cost": "16500 руб."
+        },
+        {
+          "name": "Стерилизация кошки по беременности",
+          "cost": "2700 руб."
+        },
+        {
+          "name": "Стерилизация кошки с патологией",
+          "cost": "6600 руб."
+        }
+      ]
+    },
+    {
+      "title": "Косметические операции",
+      "rows": [
+        {
+          "name": "Лечение гематомы ушной раковины (одно ухо), оперативное — кошка, собака",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Пластика мягкого неба собака",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Пластика препуциального мешка кошка, собака",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Удаление параанальной железы кошка, хорек, собака",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Удаление прибылых пальцев,удаление пальца при заболевании -возраст щенка до 6 мес.",
+          "cost": "500 руб."
+        }
+      ]
+    },
+    {
+      "title": "Лабораторные исследования",
+      "rows": [
+        {
+          "note": "Гематология"
+        },
+        {
+          "name": "Клинический анализ крови (без мазка)",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Исследование капиллярной крови на кровепаразитов",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Исследование крови на наличие микрофилярий (метод Кнотта)",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Определение группы крови у собак, экспресс-тест",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Определение группы крови у кошек экспресс-тест",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Перекрестные пробы на совместимость",
+          "cost": "600 руб."
+        },
+        {
+          "note": "Исследование гемостаза"
+        },
+        {
+          "name": "Д-димер",
+          "cost": "1600 руб."
+        },
+        {
+          "note": "Клинические и биохимические исследования мочи"
+        },
+        {
+          "name": "Клинический анализ мочи",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Соотношение белок/креатинин в моче",
+          "cost": "650 руб."
+        },
+        {
+          "name": "Бактериологический посев мочи ( с антибиотикочувствительностью)",
+          "cost": "2000 руб."
+        },
+        {
+          "note": "Паразитологические исследования"
+        },
+        {
+          "name": "Микроскопия соскоба кожи,серы ушного прохода для обнаружения клещей",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Комплексное паразитарное исследование (флотация + лямблиоз (ИХА) + криптоспоридии (ИХА) )",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Паразитологические исследование кала",
+          "cost": "800 — 1000 руб."
+        },
+        {
+          "note": "Экспресс-тесты"
+        },
+        {
+          "name": "Исследование на криптоспоридиоз (ИХА)",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Исследование на лямблиоз Giardia Ag (ИХА) у кошек и собак",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Исследование на токсоплазму Toxoplasma gondii Ag (ИХА)",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Исследование на эрлихиоз E.canis Ab (ИХА) у собак",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Исследование на дирофиляриоз CHW Ag (ИХА) у собак",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Парвовирус собак (CPV)",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Чума платоядны + парвовирус + (CDV + CPV + ISH ) собаки",
+          "cost": "2150 руб."
+        },
+        {
+          "name": "Иммунохроматография Brucella Ab (бруцеллез) у собак",
+          "cost": "550 руб."
+        },
+        {
+          "name": "Иммунохроматография CAV-1 Ag (аденовироз 1 типа, ларинготрахеит) у собак",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Иммунохроматография CAV-2 (инфекционный гепатит) у собак",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Иммунохроматография CCV/CPV Ag (короновирус/парвовирус) у собак",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Иммунохроматография CDV (чума плотоядных) у собак",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Иммунохроматография CDV/CAV-2/CPIV Ag (чума/гепатит/парагрипп) у собак",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Иммунохроматография CDV/CAV2 (чума плотоядных, аденовироз-2, трахеобронхит) у собак",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Иммунохроматография CIV Ag (вирус гриппа) у собак",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Иммунохроматография CPV Ag (парвовирус) у собак",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Иммунохроматография CPV/CCV/CRV Ag (парвовирус/короновирус/ротовирус) у собак",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Иммунохроматография FCoV Ag (короновирус) у кошек",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Иммунохроматография FCV Ag (калицивирус) у кошек",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Иммунохроматография FeLV Ag (лейкопения) у кошек",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Иммунохроматография FHV Ag (ринотрахеит, герпес) у кошек",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Иммунохроматография FIV Ab + FeLV Ag (иммунодефицит, лейкопения) у кошек",
+          "cost": "1400 руб."
+        },
+        {
+          "name": "Иммунохроматография FIV Ab (иммунодефицит) у кошек",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Иммунохроматография FPV Ag (панлейкопения) у кошек",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Герпесвирус + кальцивирус + панлейкопения (FHV + FCAV + FPV)",
+          "cost": "2150 руб."
+        },
+        {
+          "note": "Биохимические исследования крови"
+        },
+        {
+          "name": "АЛТ (аланинаминотрансфераза)",
+          "cost": "200 руб."
+        },
+        {
+          "name": "АСТ (аспартатаминотрансфераза)",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Альбумин",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Липаза общая",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Панкреатическая липаза (кошки и собаки)",
+          "cost": "1800 руб."
+        },
+        {
+          "name": "Билирубин общий",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Билирубин прямой",
+          "cost": "200 руб."
+        },
+        {
+          "name": "ГГТ (гамма-глутамилтрансфераза)",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Глюкоза",
+          "cost": "200 руб."
+        },
+        {
+          "name": "КФК общая (креатинфосфокиназа)",
+          "cost": "200 руб."
+        },
+        {
+          "name": "ЛДГ (лактатдегидрогеназа)",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Мочевина",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Белок общий",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Триглицериды",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Холестерин",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Щелочная фосфотаза",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Кальций общий",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Калий",
+          "cost": "350 руб."
+        },
+        {
+          "name": "Натрий",
+          "cost": "350 руб."
+        },
+        {
+          "name": "Хлориды",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Фосфор неорганический",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Железо",
+          "cost": "200 руб."
+        },
+        {
+          "note": "Биохимические профили"
+        },
+        {
+          "note": "Мокрая биохимия"
+        },
+        {
+          "name": "Расширенный (22 показателя) (ALT,AST, ALB,BunT, GGT,ALP,GLU, TGL,Prot,Amyl,Chol,CRT, UR,LDG,CK, Ca,Mg,Fe,CL, P, Na,K)",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Стандартный (14 показателей) (ALT,AST, ALB,BunT, GGT,ALP,GLU,Prot,CRT,UR, Ca,Cl,P,K)",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Почечный (10 показателей) (ALB, Prot, GLU,K,Ca,CRT,UR,Na,P,CL)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Печеночный (10 показателей) (ALT,ALB,AST, Prot,BunT,GGT,GLU,UR,Chol,ALP)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Предоперационный (12 показателей) (ALT,ALB,AST, Prot, BunT, GLU,K, CRT,UR,Na,U,ALP)",
+          "cost": "1100 руб."
+        },
+        {
+          "name": "Неврологический профиль (Стандартный профиль+T4-общий)",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Неврологический профиль (Сухая биохимия+Т4)",
+          "cost": "2900 руб."
+        },
+        {
+          "note": "Сухая биохимия"
+        },
+        {
+          "name": "Стандартный профиль (16 показатетелй)",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Расширенный (22 показателя)",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Почечный",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "Печеночный",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "Предоперационный",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "Электролиты",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "Коагулограмма",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Экзоты",
+          "cost": "1400 руб."
+        },
+        {
+          "name": "Аммиак",
+          "cost": "1000 руб."
+        },
+        {
+          "note": "Гормональные исследования"
+        },
+        {
+          "name": "Тироксин (Т4)",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Кортизол",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "ТТГ",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Прогестерон",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Комплекс ТТГ+Т4",
+          "cost": "2300 руб."
+        },
+        {
+          "name": "Малая дексаметазоновая проба (включает 3 забора крови)",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Проба со стимуляцией АКТГ",
+          "cost": "2500 руб."
+        },
+        {
+          "note": "Дерматологические исследования"
+        },
+        {
+          "name": "Соскоб ушного клеща",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Люминесцентная диагностика",
+          "cost": "350 руб."
+        },
+        {
+          "name": "Дерматологический соскоб",
+          "cost": "450 руб."
+        },
+        {
+          "name": "Трихоскопия (исследование на дерматомикозы)",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Посев на дерматомикозы",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Цитологический анализ",
+          "cost": "550 руб."
+        },
+        {
+          "note": "Другие исследования"
+        },
+        {
+          "name": "Сывороточный амилоид у кошек (SAA)",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "C-реактивный белок (cCRP)",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Гликированный гемоглобин HbA1c",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "Мозговой натрийуретический пептид",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Проба Ривальта (выпотная жидкость)",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Цистонин собаки (cCys)/кошки (fCys)",
+          "cost": "1500 руб."
+        }
+      ]
+    },
+    {
+      "title": "Онкология",
+      "rows": [
+        {
+          "name": "Удаление папилломы",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Удаление подкожного новообразования до 5 см.",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Удаление подкожного новообразования свыше 5 см.",
+          "cost": "2300 руб."
+        },
+        {
+          "name": "Удаление миомы",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Удаление новообразований органа ротовой полости",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Удаление новообразования органа брюшной полости",
+          "cost": "15000 руб."
+        },
+        {
+          "name": "Удаление новообразования органа грудной полости",
+          "cost": "17000 руб."
+        },
+        {
+          "name": "Удаление новообразования органа тазовой полости",
+          "cost": "15000 руб."
+        },
+        {
+          "name": "Удаление новообразования стенки мочевого пузыря",
+          "cost": "11000 руб."
+        },
+        {
+          "name": "Удаление новообразования стенки желудка или кишечника",
+          "cost": "11000 руб."
+        },
+        {
+          "name": "Удаление новообразования молочной железы (1 гряда)",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Удаление венерической саркомы",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Удаление фибромы влагалища",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Удаление семеномы у кота",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Удаление семеномы у кобеля",
+          "cost": "5500 руб."
+        },
+        {
+          "name": "Удаление новообразования слухового прохода без пластики",
+          "cost": "15000 руб."
+        },
+        {
+          "name": "Удаление новообразования слухового прохода с пластикой",
+          "cost": "18500 руб."
+        },
+        {
+          "name": "Удаление новообразования другой локализации",
+          "cost": "12000 руб."
+        },
+        {
+          "name": "Химиотерапия (1 сеанс)",
+          "cost": "5000 руб."
+        }
+      ]
+    },
+    {
+      "title": "ОРИТ и ВПЖ",
+      "rows": [
+        {
+          "name": "*Стоимость содержания в стационаре включает в себя препараты и расходные материалы, клинический анализ крови, УЗИ, рентген по необходимости. В стоимость стационара не входит биохимический анализ крови, питание (можете передать привычный рацион для питомца при отсутствии отдельных рекомендаций по питанию), МРТ. Все дополнительные манипуляции оговариваются с владельцем отдельно. Обзвон пациентов стационара осуществляется три раза в день: 9-11, 20-21. При возникновении экстренных ситуаций врач ОРИТ связывается с владельцем питомца, размещенного в ОРИТ, оперативно.",
+          "cost": "—"
+        },
+        {
+          "name": "Оксигенотерапия 12 ч.",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Оксигенотерапия 3 ч.",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Оксигенотерапия 6 ч.",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Постановка эзофагостомического зонда, трахеостомия, торакальный дренаж",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Реанимационные мероприятия за 1 час",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Стабилизация послеоперационного пациента 1 час",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Сутки стационара кошка",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Сутки стационара собака до 10 кг",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Сутки стационара собака 10-20 кг",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Сутки стационара кошка",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Сутки стационара собака 20-30 кг",
+          "cost": "12000 руб."
+        },
+        {
+          "name": "Сутки стационара собака 30-40 кг",
+          "cost": "14000 руб."
+        },
+        {
+          "name": "Сутки стационара собака свыше 40 кг",
+          "cost": "в зависимости от тяжести состояния и необходимой терапии"
+        },
+        {
+          "name": "Ночной стационар",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Стационар категория А до 10 кг.",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Стационар категория А до 25 кг.",
+          "cost": "1300 руб."
+        },
+        {
+          "name": "Стационар категория А до 40 кг.",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Стационар категория А свыше 40 кг.",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Стационар категория Б до 10 кг.",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Стационар категория Б до 25 кг.",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Стационар категория Б до 40 кг.",
+          "cost": "1900 руб."
+        },
+        {
+          "name": "Стационар категория Б свыше 40 кг.",
+          "cost": "2300 руб."
+        },
+        {
+          "name": "Стационар категория В до 10 кг.",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Стационар категория В до 25 кг.",
+          "cost": "2300 руб."
+        },
+        {
+          "name": "Стационар категория В до 40 кг.",
+          "cost": "2600 руб."
+        },
+        {
+          "name": "Стационар категория В свыше 40 кг.",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Гемотрансфузия (2 ОАК)",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Инфузионная терапия (1 час)",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Катетеризация МП (ОРИТ)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Постановка катетера в/в ( ОРИТ )",
+          "cost": "250 руб."
+        },
+        {
+          "name": "Тонометрия (стационар 12 часов)",
+          "cost": "500 руб."
+        },
+        {
+          "name": "УЗИ «ОРИТ»",
+          "cost": "500 руб."
+        }
+      ]
+    },
+    {
+      "title": "Ортопедия, травматология конечностей",
+      "rows": [
+        {
+          "name": "TPLO Хирургическое лечение ПКС до 20 кг.",
+          "cost": "37000 руб."
+        },
+        {
+          "name": "TPLO Хирургическое лечение ПКС свыше 20 кг.",
+          "cost": "40000 руб."
+        },
+        {
+          "name": "Ампутация конечности",
+          "cost": "8500 руб."
+        },
+        {
+          "name": "Ампутация фаланги",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Артродез запястного, пястных, заплюсневого, плюсневых суставов",
+          "cost": "9000 руб."
+        },
+        {
+          "name": "Артродез плечевого, локтевого, коленного суставов",
+          "cost": "12000 руб."
+        },
+        {
+          "name": "Вправление вывиха височно-нижнечелюстного сустава с фиксацией",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Демонтаж накостных, интрамедуллярных металлоимплантов",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Корригирующая остеотомия трубчатых костей",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Лонный симфизиодез",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "МВКч с остеотомией",
+          "cost": "12000 руб."
+        },
+        {
+          "name": "МВКч трохлеопластика, транспозиция, дублик",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Остеосинтез (артропластика) — резекция головки бедра (без стоим. металлоконс)",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Остеосинтез внутрисуставные переломы ТИП 1-5",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Остеосинтез околосуставные переломы трубч.костей (сложные)",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Остеосинтез перелом (диастаз) симфиза нижней челюсти",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Остеосинтез перелом пястных, плюсневых костей",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Остеосинтез переломы средней трети диафиза трубчатых костей (простые)",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Остеосинтез переломы средней трети диафиза трубчатых костей (сложные)",
+          "cost": "9000 руб."
+        },
+        {
+          "name": "Остеосинтез пластика сухожилий",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Остеосинтез разрыв ПКС (фабелло-тибиальный шов)",
+          "cost": "9000 руб."
+        },
+        {
+          "name": "Остеосинтез хвоста, ампутация хвоста",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Пункция сустава (без стоимости анестезии)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Хирургическое лечение вывиха плечевого, локтевого, ТБС суставов",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Хирургическое лечение РОХ",
+          "cost": "10000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Офтальмология",
+      "rows": [
+        {
+          "note": "Терапия и дополнительные исследования"
+        },
+        {
+          "name": "Индивидуальный прием вне рабочего графика приема",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Офтальмологический прием (с обследованием)",
+          "cost": "1650 руб."
+        },
+        {
+          "name": "Офтальмологический прием повторный (в течении 14 дней)",
+          "cost": "1300 руб."
+        },
+        {
+          "name": "Офтальмоскопия (визуальная оценка глазного дна)",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Консультация. Неполноценный короткий приём (без обследования)",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Оценка хроматических зрачкомоторных реакций",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Флюоресцеиновый тест, Джонс 1",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Тест Ширмера — 1 (измерение слезопродукции глаза) 1 глаз",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Тест Ширмера — 1, 2 (измерение базальной слезопродукции глаза с анестетиком) 1 глаз",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Проба Зейдля (исследование герметичности роговицы)",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Лизамин-Гринн, Розбенгал тест",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Проба Норна (тест для оценки времени удержания слёзной плёнки)",
+          "cost": "300 руб."
+        },
+        {
+          "name": "УЗ-исследование глазного яблока",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Измерение внутриглазного давления",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Отбор материала на исследования",
+          "cost": "150 руб."
+        },
+        {
+          "note": "Хирургия и манипуляции"
+        },
+        {
+          "name": "Санация глаза и век",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Хирургическая обработка раны (без шва)",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Хирургическая обработка раны с наложением шва 1 категории",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Хирургическая обработка раны с наложением шва 2 категории",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Хирургическая обработка раны с наложением шва 3 категории",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Промывание носослёзной системы (1 глаз). Джонс 2",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Активация слезной точки (при атрезии)",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Катетеризация/дренирование носослезной системы",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Бужирование слезной точки и НСК",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Механическая эпиляция ресниц при дистихиазе",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Удаление инородного тела из конъюнктивального мешка",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Субконъюнктивальная инъекция",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Инъекция в переднюю камеру глаза /Пункция ПКГ",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Инъекция в стекловидное тело",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Дебридмент роговицы",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Удаление инородного тела из роговицы",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Блефарорафия, тарзорафия (наложение временных швов на веки/3-е веко для временной защиты/укрытия роговицы)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Вскрытие абсцесса 1 категории",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Вскрытие абсцесса 2 категории",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Наложение временных швов при завороте век",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Клиновидная резекция ребра века",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Латеральная кантопластика 1 глаз",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Медиальная кантопластика",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Блефаропластика при энтропионе простая",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Блефаропластика при энтропионе сложная",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Контурная пластика при энтропионе (хирургическая коррекция заворота век) 1 глаз",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Блефаропластика сложная, при новообразованиях, травмах, колобомах,diamond eyes",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Хирургическое удаление эктопических ресниц",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Пластика носовой складки (ридектомия)",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Пластика лобных складок кожи (звездчатая ридектомия)",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Фиксация лобных складок",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Дренирование ретробульрабного пространства",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Хирургическое лечение проптоза глазного яблока (вправление глазного яблока)",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Энуклеация (удаление глазного яблока)",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Экзентерация (удаление глазного яблока с содержимым орбиты)",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Эвисцерация (удаление содержимого глазного яблока)",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Экстракапсулярная экстракция хрусталика",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Хирургическое лечение пролапса слезной железы третьего века",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Механическое вправление пролапса слезной железы третьего века",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Хирургическое лечение эверсии хряща третьего века",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Хирургическое лечение травм и новообразований третьего века 1 категория",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Хирургическое лечение травм и новообразований третьего века 2 категория",
+          "cost": "4300 руб."
+        },
+        {
+          "name": "Хирургическое лечение травм и новообразований третьего века 3 категория",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Поверхностная кератэктомия",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Решетчатая/точечная кератэктомия",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Конъюнктивальная пластика роговицы",
+          "cost": "12000 руб."
+        },
+        {
+          "name": "Корнеосклеральная транспозиция",
+          "cost": "15000 руб."
+        },
+        {
+          "name": "Сквозная кератопластика",
+          "cost": "20000 руб."
+        },
+        {
+          "name": "Снятие швов с роговицы 1 категория",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Снятие швов с роговицы 2 категория",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Наложение роговичного шва при травмах 1 категория",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Наложение роговичного шва при травмах 2 категория",
+          "cost": "6500 руб."
+        },
+        {
+          "name": "Наложение роговичного шва при травмах 3 категория",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Хирургическое лечение сквозных повреждений роговицы с выпадением интраокулярных структур 1 категории",
+          "cost": "15000 руб."
+        },
+        {
+          "name": "Хирургическое лечение сквозных повреждений роговицы с выпадением интраокулярных структур 2 категории",
+          "cost": "17500 руб."
+        },
+        {
+          "name": "Хирургическое лечение сквозных повреждений роговицы с выпадением интраокулярных структур 3 категории",
+          "cost": "20000 руб."
+        },
+        {
+          "name": "Хирургическое лечение корнео-склерального дермоида 1 категории",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Хирургическое лечение корнео-склерального дермоида 2 категории",
+          "cost": "6500 руб."
+        },
+        {
+          "name": "Хирургическое лечение корнео-склерального дермоида 3 категории",
+          "cost": "8000 руб."
+        },
+        {
+          "name": "Хирургическое лечение лимбальной меланоцитомы",
+          "cost": "10000 руб."
+        },
+        {
+          "name": "Транспозиция протока слюнной железы при СКК",
+          "cost": "10000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Приемы специалистов",
+      "rows": [
+        {
+          "name": "*Пеленки, перчатки в стоимость приема включены",
+          "cost": "—"
+        },
+        {
+          "name": "Консультация без животного",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Ночной прием",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Первичный прием врача узкой специальности",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Повторный прием врача узкой специальности",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Первичный прием врача — Гастроэнтеролога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Ортопеда",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Ратолога, экзопатолога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Анестезиолога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Дерматолога",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Первичный прием врача — Кардиолога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Невролога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Нефролога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Онколога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Орнитолога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием врача — Офтальмолога",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Первичный прием врача — Эндокринолога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием — Терапевта",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Первичный прием — Хирурга",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Повторный прием врача — Дерматолога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Повторный прием врача — Гастроэнтеролога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием врача — Анестезиолога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием врача — Нефролога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием врача — Невролога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием врача — Онколога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием врача — Орнитолога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием врача — Ортопеда",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием врача — Офтальмолога",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Повторный прием врача — Ратолога, экзопатолога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием — Кардиолога",
+          "cost": "750 руб."
+        },
+        {
+          "name": "Повторный прием — Терапевта",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Повторный прием — Хирурга",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Вызов врача в нерабочее время",
+          "cost": "1000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Седация (без учета препарата)",
+      "rows": [
+        {
+          "name": "Седация",
+          "cost": "500 руб."
+        }
+      ]
+    },
+    {
+      "title": "Стоматология",
+      "rows": [
+        {
+          "name": "Снятие зубного камня механически (ручным способом)",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Чистка зубов скалером (без седации)",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Удаление инородного тела из ротовой полости",
+          "cost": "1000 руб."
+        },
+        {
+          "note": "Терапевтическая стоматология (Ломоносова)"
+        },
+        {
+          "name": "Первичный прием врача стоматолога",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Повторный прием врача стоматолога",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Послеоперационный контроль",
+          "cost": "бесплатно"
+        },
+        {
+          "name": "Справка по клиническому случаю",
+          "cost": "1000 руб."
+        },
+        {
+          "note": "Хирургическая стоматология (Ломоносова)"
+        },
+        {
+          "name": "Декоративные стразы (1 зуб)",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Ультразвуковая чистка ротовой полости I категория сложности",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Ультразвуковая чистка ротовой полости II категория сложности",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Ультразвуковая чистка ротовой полости III категория сложности",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Удаление мягкого налета",
+          "cost": "1500 руб."
+        },
+        {
+          "note": "Санация ротовой полости"
+        },
+        {
+          "name": "Санация ротовой полости 1 категория",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Санация ротовой полости 2 категория",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Санация ротовой полости 3 категория",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Шинирование зубов",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Избирательная шлифовка",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Реставрация сколов эмали (гиперплазии эмали) 1 зуб",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Реставрация эмали при генерализованной гиперплазия эмали",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Проведение биопсии",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Лечение кариеса",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Лечение глубокого кариеса",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Удаление временного (молочного) зуба — клык, 1 зуб",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Удаление временного (молочного) зуба — резец, 1 зуб",
+          "cost": "250 руб."
+        },
+        {
+          "name": "Удаление временного премоляра, 1 зуб",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Удаление постоянного зуба простое",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Удаление постоянного зуба сложное",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Тотальная экстракция у кошек, 1 сторона с резцами и клыками",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Тотальная экстракция у кошек, 1 сторона без резцов и клыков",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Операция при затрудненном прорезывании, 1 зуб",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Удаление ретинированного зуба",
+          "cost": "900 руб."
+        },
+        {
+          "name": "Гингивоэктомия",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Пластика десны",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Закрытие ороназального сообщения, 1 сторона",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Закрытие ороантрального сообщения, 1 сторона",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Операция при тугой губе",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Марсупиализация кисты слюнной железы",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Резекция верхушки корня",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Ампутация корня",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Гемисекция с лечением канала",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Удаление новообразования ротовой полости",
+          "cost": "2000 руб."
+        },
+        {
+          "note": "Ортодонтия (Ломоносова)"
+        },
+        {
+          "name": "Установка брекет системы, 1 сегмент (101-110, 201-210, 301-310, 401-410)",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Снятие брекет системы, 1 сегмент",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Снятие брекет системы, 1 композита",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Фиксация ретейлера",
+          "cost": "5000 руб."
+        },
+        {
+          "note": "Стоматологический рентген (Ломоносова)"
+        },
+        {
+          "name": "Обзорный дентальный рентген кошки",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Обзорный дентальный рентген собаки до 5 кг.",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Обзорный дентальный рентген собаки 5-15 кг.",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Обзорный дентальный рентген собаки более 15 кг.",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Дентальный рентген, 1 снимок",
+          "cost": "300 руб."
+        },
+        {
+          "note": "Эндодонтия (Ломоносова)"
+        },
+        {
+          "name": "Лечение витальной части пульпы",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Лечение клыка у кошек",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Лечение клыка у собак мелких пород",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Лечение клыка у собак средних и крупных пород",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Лечение 1-корневого зуба",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Лечение 2-корневого зуба",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Лечение 3-корневого зуба",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Временное пломбирование зуба",
+          "cost": "2000 руб."
+        },
+        {
+          "note": "Ортопедия (Ломоносова)"
+        },
+        {
+          "name": "Временная коронка",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Подготовка зуба к протезированию",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Фиксация коронки",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Снятие слепков, 1 челюсть",
+          "cost": "700 руб."
+        },
+        {
+          "note": "Травматология (Ломоносова)"
+        },
+        {
+          "name": "Лечение вывиха зуба",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Лечение вывиха височно-нижнечелюстного сустава",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Лечение авульсии губы",
+          "cost": "2000 руб."
+        },
+        {
+          "note": "Фиксация перелома челюсти"
+        },
+        {
+          "name": "1 категория",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "2 категория",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "3 категория",
+          "cost": "6000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Терапевтические манипуляции",
+      "rows": [
+        {
+          "name": "Анализ крови на уровень глюкозы (глюкометр)",
+          "cost": "250 руб."
+        },
+        {
+          "name": "Аспирация жидкости из грудной/брюшной полости кошка,собака",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Биопсия костного мозга для морфологического исследования (без анестезии и исследования)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Биопсия мягких тканей для гистологического исследования (без стоимости исследования и анестезии)/панч-биопсия/трукат-биопсия",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Биопсия мягких тканей для цитологического исследования (без стоимости исследования и анестезии)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Внутривенное введение лекарственных средств перфузором 1 час (без стоимости медикаментов)",
+          "cost": "550 руб."
+        },
+        {
+          "name": "Внутривенное капельное введение лекарственных средств, 1 час (без стоимости медикаментов)",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Внутривенное струйное введение лекарственных средств (без стоимости препарата)",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Дача лекарственных препаратов, таблеток, жидкостей (без учета препаратов)",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Инъекция (подкожная или внутримышечная)",
+          "cost": "70 руб."
+        },
+        {
+          "name": "Катетеризация мочевого пузыря (кошка/кот/хорек/собака до 10 кг.)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Катетеризация мочевого пузыря кобель/сука",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Клизма очистительная (без стоимости анестезии) кошка, собака до 10 кг.",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Клизма очистительная (без стоимости анестезии) собака >10 кг.",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Местная блокада",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Обработка от эктопаразитов (без стоимости препарата)",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Обработка раны",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Обработка швов",
+          "cost": "150 руб."
+        },
+        {
+          "name": "Осмотр полости рта под седацией ( без учета медикаментов)",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Отбор крови для лабораторного исследования",
+          "cost": "400 руб."
+        },
+        {
+          "name": "Отбор материала для исследования под контролем УЗИ",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Отбор мочи катетеризацией",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Отбор мочи механически",
+          "cost": "200 руб."
+        },
+        {
+          "name": "Отбор мочи цистоцентезом",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Отведение мочи мануально кошка, собака",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Перикардиоцентез",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Постановка в/в катетера",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Постановка активного дренажа (без стоимости анестезии)",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Постановка дренажа",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Постановка эзофагостомического зонда кошка, собака до 10 кг.",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Постановка эпидурального катетера",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Промывание брюшной полости кошка, собака",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Промывание дренажа",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Промывание желудка кошка, собака",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Промывание мочевого пузыря при поставленном ранее катетере кошка, собака до 10 кг.",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Промывание носовой полости кошка, собака (без стоимости анестезии)",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Пункция",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Раневая обработка 1 категории",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Раневая обработка 2 категории",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Раневая обработка 3 категории",
+          "cost": "1300 руб."
+        },
+        {
+          "name": "Родовспоможение за 1 час (без медикаментов)",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Снятие швов",
+          "cost": "250 руб."
+        },
+        {
+          "name": "Термометрия",
+          "cost": "100 руб."
+        },
+        {
+          "name": "Тонкоигольная биопсия",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Тонометрия (прием 1 исследование)",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Торакоцентез (без стоимости анестезии и расходных материалов)",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Удаление клеща",
+          "cost": "150 руб."
+        },
+        {
+          "name": "Фиксация агрессивного животного",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Холецистоцентез — кошка, собака",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Эвтаназия грызунов",
+          "cost": "1200 руб."
+        },
+        {
+          "name": "Эвтаназия до 5 кг.",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Эвтаназия до 10 кг.",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Эвтаназия до 25 кг.",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Эвтаназия свыше 25 кг.",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Кремация до 20 кг",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Кремация 20-40 кг",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Кремация 40-60 кг",
+          "cost": "9000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Хирургия (без учета анестезиологического сопровождения)",
+      "rows": [
+        {
+          "name": "Вскрытие глубоких флегмон, абсцесса/кюретаж/дренаж",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Вскрытие поверхностных флегмон, абсцесса/кюретаж/дренаж",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Ушивание пупочной грыжи 1 категории",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Ушивание пупочной грыжи 2 категории",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Ушивание паховой грыжи 1 категории",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Ушивание паховой грыжи 2 категории",
+          "cost": "5500 руб."
+        },
+        {
+          "name": "Ушивание промежностной грыжи 1 категории",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Ушивание промежностной грыжи 2 категории",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Диагностическая лапаротомия до 10 кг.",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Диагностическая лапаротомия до 30 кг.",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Диагностическая лапаротомия свыше 30 кг.",
+          "cost": "5500 руб."
+        },
+        {
+          "name": "Кесарево сечение до 10 кг. (без анест. и расходников)",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Кесарево сечение 10-25 кг. (без анест. и расходников)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Кесарево сечение свыше 25 кг. (без анест. и расходников)",
+          "cost": "12000 руб."
+        },
+        {
+          "name": "Лапароцентез",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Операции на органах ГБС и селезенке до 10 кг.",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Операции на органах ГБС и селезенке 10-25 кг.",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Операции на органах ГБС и селезенке 25-40 кг.",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Операции на органах ГБС и селезенке свыше 40 кг.",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Операции на органах грудной полости до 10 кг.",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Операции на органах грудной полости 10-25 кг.",
+          "cost": "5700 руб."
+        },
+        {
+          "name": "Операции на органах грудной полости 25-40 кг.",
+          "cost": "6500 руб."
+        },
+        {
+          "name": "Операции на органах грудной полости свыше 40 кг.",
+          "cost": "7600 руб."
+        },
+        {
+          "name": "Операции на органах ЖКТ до 10 кг.",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Операции на органах ЖКТ 10-25 кг.",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Операции на органах ЖКТ 25-40 кг.",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Операции на органах ЖКТ свыше 40 кг.",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Удаление инородного тела из желудка",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Удаление инородного тела из кишечника",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Операции на органах МВС до 10 кг.",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Операции на органах МВС 10-25 кг.",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Операции на органах МВС 25-40 кг.",
+          "cost": "5000 руб."
+        },
+        {
+          "name": "Операции на органах МВС свыше 40 кг.",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Уретростомия (кот)",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Уретростомия (собака)",
+          "cost": "7500 руб."
+        },
+        {
+          "name": "Модифицированная уретростомия кошек",
+          "cost": "1200 руб."
+        },
+        {
+          "name": "Цистотомия кошка (операция на мочевом пузыре)",
+          "cost": "6000 руб."
+        },
+        {
+          "name": "Реконструктивная хирургия до 10 кг.",
+          "cost": "3000 руб."
+        },
+        {
+          "name": "Реконструктивная хирургия 10-25 кг.",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Реконструктивная хирургия 25-40 кг.",
+          "cost": "4500 руб."
+        },
+        {
+          "name": "Реконструктивная хирургия свыше 40 кг.",
+          "cost": "5500 руб."
+        },
+        {
+          "name": "Ушивание раны без анестезии",
+          "cost": "700 руб."
+        },
+        {
+          "name": "Хирургическое лечение БЦС",
+          "cost": "7000 руб."
+        },
+        {
+          "name": "Холецистэктомия до 10 кг. (удаление желочного пузыря)",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Холецистэктомия 10-25 кг. (удаление желочного пузыря)",
+          "cost": "5000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Экзотология",
+      "rows": [
+        {
+          "name": "Подрезка когтей грызунам, птицам",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Коррекция клюва черепахам, птицам 1 категории",
+          "cost": "350 руб."
+        },
+        {
+          "name": "Коррекция клюва черепахам, птицам 2 категории",
+          "cost": "500 руб."
+        },
+        {
+          "name": "Коррекция клюва черепахам, птицам 3 категории",
+          "cost": "800 руб."
+        },
+        {
+          "name": "Отоскопия без седации (мелкие млекопитающие)",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Родовспоможение птицам",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Постановка в/в катетера",
+          "cost": "300 руб."
+        },
+        {
+          "name": "Промывание носослезного канала у кролика",
+          "cost": "800 руб."
+        },
+        {
+          "note": "Стоматология грызунов"
+        },
+        {
+          "name": "Коррекция зубов (только резцы)",
+          "cost": "600 руб."
+        },
+        {
+          "name": "Коррекция щечных зубов",
+          "cost": "1600 руб."
+        },
+        {
+          "name": "Удаление зуба (резец)",
+          "cost": "1200 руб."
+        },
+        {
+          "name": "Удаление зуба (щечный)",
+          "cost": "1000 руб."
+        },
+        {
+          "name": "Удаление абсцесса 1 категории",
+          "cost": "1700 руб."
+        },
+        {
+          "name": "Удаление абсцесса 2 категории",
+          "cost": "2500 руб."
+        },
+        {
+          "note": "Хирургия (без учета анестезиологического сопровождения)"
+        },
+        {
+          "name": "Кастрация мелкого грызуна, кролика, хорька",
+          "cost": "2000 руб."
+        },
+        {
+          "name": "Стерилизация мелкого грызуна (крысы, морские свинки, шиншиллы)",
+          "cost": "4000 руб."
+        },
+        {
+          "name": "Удаление новообразование молочной железы",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Удаление новообразования в брюшной полости 1 категории",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Удаление новообразования в брюшной полости 2 категории",
+          "cost": "3500 руб."
+        },
+        {
+          "name": "Удаление новообразование подкожной локализации 1 категории",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Удаление новообразование подкожной локализации 2 категории",
+          "cost": "2500 руб."
+        },
+        {
+          "name": "Цистотомия морских свинок, кроликов",
+          "cost": "2700 руб."
+        },
+        {
+          "name": "Удаление абсцесса уха у черепах",
+          "cost": "1500 руб."
+        },
+        {
+          "name": "Санация абсцессов среднего уха у грызунов",
+          "cost": "1000 руб."
+        }
+      ]
+    },
+    {
+      "title": "Эндоскопия",
+      "rows": [
+        {
+          "name": "Эзофагогастроскопия",
+          "cost": "5000 руб."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "title": "Слова благодарности",
+      "url": "https://smolensk.vet-centre.ru/testimonial/slova-blagodarnosti/",
+      "name": "Светлана",
+      "date": "30.11.2026",
+      "stars": 5
+    },
+    {
+      "title": "Спасибо",
+      "url": "https://smolensk.vet-centre.ru/testimonial/spasibo-3/",
+      "name": "Анатолий",
+      "date": "23.11.2026",
+      "stars": 5
+    },
+    {
+      "title": "Отличная клиника",
+      "url": "https://smolensk.vet-centre.ru/testimonial/otlichnaya-klinika/",
+      "name": "Марина",
+      "date": "09.11.2026",
+      "stars": 5
+    },
+    {
+      "title": "Быстрая и компетентная помощь",
+      "url": "https://smolensk.vet-centre.ru/testimonial/bystraya-i-kompetentnaya-pomoshh/",
+      "name": "Екатерина",
+      "date": "26.10.2026",
+      "stars": 5
+    },
+    {
+      "title": "Огромная благодарность врачам ветеринарного центра!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/ogromnaya-blagodarnost-vracham-veterinarnogo-centra/",
+      "name": "Татьяна",
+      "date": "26.10.2026",
+      "stars": 5
+    },
+    {
+      "title": "Приводили собаку на кастрацию, всё",
+      "url": "https://smolensk.vet-centre.ru/testimonial/privodili-sobaku-na-kastraciyu-vsyo/",
+      "name": "Екатерина",
+      "date": "18.09.2026",
+      "stars": 5
+    },
+    {
+      "title": "БЛАГОДАРНОСТЬ",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-13/",
+      "name": "Елена",
+      "date": "03.08.2026",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность Сорокину Павлу Алексеевичу",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-sorokinu-pavlu-alekseevichu/",
+      "name": "Яна",
+      "date": "21.07.2026",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность Галине Игоревне",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-galine-igorevne/",
+      "name": "Ирина",
+      "date": "20.07.2026",
+      "stars": 5
+    },
+    {
+      "title": "Спасибо за Тишу!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/spasibo-za-tishu/",
+      "name": "Елена",
+      "date": "22.06.2026",
+      "stars": 5
+    },
+    {
+      "title": "Хочу от всей души поблагодарить",
+      "url": "https://smolensk.vet-centre.ru/testimonial/xochu-ot-vsej-dushi-poblagodarit/",
+      "name": "Карина",
+      "date": "29.04.2026",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность доктору за спасение",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-doktoru-za-spasenie/",
+      "name": "Алла",
+      "date": "10.04.2026",
+      "stars": 5
+    },
+    {
+      "title": "БЛАГОДАРНОСТЬ",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-12/",
+      "name": "Артамонова Ирина Михайловна",
+      "date": "30.03.2026",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-11/",
+      "name": "Светлана",
+      "date": "11.03.2026",
+      "stars": 5
+    },
+    {
+      "title": "Огромное Спасибо",
+      "url": "https://smolensk.vet-centre.ru/testimonial/ogromnoe-spasibo-3/",
+      "name": "Марина",
+      "date": "23.02.2026",
+      "stars": 5
+    },
+    {
+      "title": "Отзыв врачу",
+      "url": "https://smolensk.vet-centre.ru/testimonial/otzyv-vrachu-2/",
+      "name": "Алина",
+      "date": "02.02.2026",
+      "stars": 5
+    },
+    {
+      "title": "Отзыв",
+      "url": "https://smolensk.vet-centre.ru/testimonial/otzyv-2/",
+      "name": "Виктория",
+      "date": "29.01.2026",
+      "stars": 5
+    },
+    {
+      "title": "Отзыв врачу",
+      "url": "https://smolensk.vet-centre.ru/testimonial/otzyv-vrachu/",
+      "name": "Ирина",
+      "date": "22.12.2025",
+      "stars": 5
+    },
+    {
+      "title": "СПАСИБО!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/spasibo-2/",
+      "name": "Елена",
+      "date": "10.12.2025",
+      "stars": 5
+    },
+    {
+      "title": "Огромное спасибо доктору. Обратились с",
+      "url": "https://smolensk.vet-centre.ru/testimonial/ogromnoe-spasibo-doktoru-obratilis-s/",
+      "name": "Виталий",
+      "date": "27.10.2025",
+      "stars": 5
+    },
+    {
+      "title": "Хочу выразить благодарность Котову Денису Дмитриевичу",
+      "url": "https://smolensk.vet-centre.ru/testimonial/xochu-vyrazit-blagodarnost-kotovu-denisu-dmitrievichu/",
+      "name": "Ольга",
+      "date": "24.10.2025",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность за оказание помощи",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-za-okazanie-pomoshhi/",
+      "name": "Джамиля",
+      "date": "15.09.2025",
+      "stars": 5
+    },
+    {
+      "title": "БЛАГОЛАРНОСТЬ ЗА ДОБРОТУ И ПРОФЕССИОНАЛИЗМ!!!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagolarnost-za-dobrotu-i-professionalizm/",
+      "name": "Азарова Лидия Владимировна",
+      "date": "29.08.2025",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность за работу",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-za-rabotu/",
+      "name": "Нина",
+      "date": "18.07.2025",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-10/",
+      "name": "Людмила",
+      "date": "07.07.2025",
+      "stars": 5
+    },
+    {
+      "title": "Спасибо большое Борису Юрьевичу за",
+      "url": "https://smolensk.vet-centre.ru/testimonial/spasibo-bolshoe-borisu-yurevichu-za/",
+      "name": "Виктория",
+      "date": "23.06.2025",
+      "stars": 5
+    },
+    {
+      "title": "Хочу выразить огромную благодарность доктору",
+      "url": "https://smolensk.vet-centre.ru/testimonial/xochu-vyrazit-ogromnuyu-blagodarnost-doktoru-2/",
+      "name": "Валерия",
+      "date": "11.06.2025",
+      "stars": 5
+    },
+    {
+      "title": "Хочу выразить благодарность доктору Котову",
+      "url": "https://smolensk.vet-centre.ru/testimonial/xochu-vyrazit-blagodarnost-doktoru-kotovu/",
+      "name": "Светлана",
+      "date": "09.06.2025",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность доктору",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-doktoru/",
+      "name": "Лина",
+      "date": "26.05.2025",
+      "stars": 5
+    },
+    {
+      "title": "Ротолог",
+      "url": "https://smolensk.vet-centre.ru/testimonial/rotolog/",
+      "name": "Виктория Григорьева",
+      "date": "12.05.2025",
+      "stars": 5
+    },
+    {
+      "title": "Лекси",
+      "url": "https://smolensk.vet-centre.ru/testimonial/leksi/",
+      "name": "Захарченко Наталья Юрьевна",
+      "date": "07.05.2025",
+      "stars": 5
+    },
+    {
+      "title": "Экстренная помощь оказана , спасибо профессионалам",
+      "url": "https://smolensk.vet-centre.ru/testimonial/ekstrennaya-pomoshh-okazana-spasibo-professionalam/",
+      "name": "Татьяна Герман",
+      "date": "25.04.2025",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-9/",
+      "name": "Кристина",
+      "date": "21.04.2025",
+      "stars": 5
+    },
+    {
+      "title": "Хочу выразить огромную благодарность доктору",
+      "url": "https://smolensk.vet-centre.ru/testimonial/xochu-vyrazit-ogromnuyu-blagodarnost-doktoru/",
+      "name": "Фетисова Юлия Николаевна",
+      "date": "02.04.2025",
+      "stars": 5
+    },
+    {
+      "title": "Супер Доктор",
+      "url": "https://smolensk.vet-centre.ru/testimonial/super-doktor/",
+      "name": "Полина Мысшакова",
+      "date": "17.01.2025",
+      "stars": 5
+    },
+    {
+      "title": "приём у дерматолога,вакцинация",
+      "url": "https://smolensk.vet-centre.ru/testimonial/priyom-u-dermatologavakcinaciya/",
+      "name": "Максим",
+      "date": "04.12.2024",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-8/",
+      "name": "Юлия",
+      "date": "21.10.2024",
+      "stars": 5
+    },
+    {
+      "title": "благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-7/",
+      "name": "Вера",
+      "date": "18.10.2024",
+      "stars": 5
+    },
+    {
+      "title": "Хотим выразить слова искренней благодарности",
+      "url": "https://smolensk.vet-centre.ru/testimonial/xotim-vyrazit-slova-iskrennej-blagodarnosti/",
+      "name": "Анастасия",
+      "date": "27.09.2024",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-6/",
+      "name": "Александра",
+      "date": "28.06.2024",
+      "stars": 5
+    },
+    {
+      "title": "Благодарю",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodaryu-2/",
+      "name": "Татьяна",
+      "date": "24.05.2024",
+      "stars": 5
+    },
+    {
+      "title": "благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-5/",
+      "name": "Светлана",
+      "date": "05.03.2024",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-2/",
+      "name": "Мария",
+      "date": "07.02.2024",
+      "stars": 5
+    },
+    {
+      "title": "Хочу поблагодарить за ваш труд,Марченко",
+      "url": "https://smolensk.vet-centre.ru/testimonial/xochu-poblagodarit-za-vash-trudmarchenko/",
+      "name": "Ирина",
+      "date": "16.01.2024",
+      "stars": 5
+    },
+    {
+      "title": "благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost/",
+      "name": "Стельмахов Максим Владимирович",
+      "date": "13.12.2023",
+      "stars": 5
+    },
+    {
+      "title": "Спасибо большое Борису Юрьевичу Бурносову",
+      "url": "https://smolensk.vet-centre.ru/testimonial/spasibo-bolshoe-borisu-yurevichu-burnosovu/",
+      "name": "Екатерина",
+      "date": "31.05.2023",
+      "stars": 5
+    },
+    {
+      "title": "Тина",
+      "url": "https://smolensk.vet-centre.ru/testimonial/tina/",
+      "name": "Жанна",
+      "date": "16.04.2023",
+      "stars": 5
+    },
+    {
+      "title": "Спасибо!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/spasibo/",
+      "name": "Марина",
+      "date": "27.01.2023",
+      "stars": 5
+    },
+    {
+      "title": "Выражаю благодарность доктору Сорокину Павлу",
+      "url": "https://smolensk.vet-centre.ru/testimonial/vyrazhayu-blagodarnost-doktoru-sorokinu-pavlu/",
+      "name": "Анна",
+      "date": "19.01.2023",
+      "stars": 5
+    },
+    {
+      "title": "Аллергия",
+      "url": "https://smolensk.vet-centre.ru/testimonial/allergiya/",
+      "name": "Наталья",
+      "date": "01.12.2022",
+      "stars": 5
+    },
+    {
+      "title": "Отзыв",
+      "url": "https://smolensk.vet-centre.ru/testimonial/otzyv/",
+      "name": "Екатерина",
+      "date": "11.10.2022",
+      "stars": 5
+    },
+    {
+      "title": "Признательность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/priznatelnost/",
+      "name": "Олеся",
+      "date": "21.05.2022",
+      "stars": 5
+    },
+    {
+      "title": "Выражаю огромную признательность врачам",
+      "url": "https://smolensk.vet-centre.ru/testimonial/vyrazhayu-ogromnuyu-priznatelnost-vracham/",
+      "name": "Татьяна",
+      "date": "24.03.2022",
+      "stars": 5
+    },
+    {
+      "title": "Операция Алабаю",
+      "url": "https://smolensk.vet-centre.ru/testimonial/operaciya-alabayu/",
+      "name": "Истам",
+      "date": "18.11.2021",
+      "stars": 5
+    },
+    {
+      "title": "Благодарю!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodaryu/",
+      "name": "Екатерина",
+      "date": "05.07.2021",
+      "stars": 5
+    },
+    {
+      "title": "Вы — лучшие",
+      "url": "https://smolensk.vet-centre.ru/testimonial/vy-luchshie/",
+      "name": "Зоя",
+      "date": "15.04.2021",
+      "stars": 5
+    },
+    {
+      "title": "Ветклиника Базылевского-Смоленск-здесь лучшие специалисты!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/vetklinika-bazylevskogo-smolensk-zdes-luchshie-specialisty/",
+      "name": "Лариса",
+      "date": "10.02.2021",
+      "stars": 5
+    },
+    {
+      "title": "Спасибо за жизнь Тимоши!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/otzyv-spasibo-za-zhizn-timoshi/",
+      "name": "Людмила",
+      "date": "02.10.2020",
+      "stars": 5
+    },
+    {
+      "title": "Огромное спасибо!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/ogromnoe-spasibo-2/",
+      "name": "Кристина Иванова",
+      "date": "09.09.2020",
+      "stars": 5
+    },
+    {
+      "title": "Выражаю огромную благодарность",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-4/",
+      "name": "Наталья Солдатенкова",
+      "date": "29.07.2020",
+      "stars": 5
+    },
+    {
+      "title": "Благодарность врачам",
+      "url": "https://smolensk.vet-centre.ru/testimonial/blagodarnost-3/",
+      "name": "Александр Косашвили",
+      "date": "15.05.2020",
+      "stars": 5
+    },
+    {
+      "title": "Спасибо за ваш труд",
+      "url": "https://smolensk.vet-centre.ru/testimonial/spasibo-za-vash-trud/",
+      "name": "Миронова Галина",
+      "date": "14.02.2020",
+      "stars": 5
+    },
+    {
+      "title": "Огромное спасибо!!!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/ogromnoe-spasibo/",
+      "name": "Надежда",
+      "date": "10.12.2019",
+      "stars": 5
+    },
+    {
+      "title": "Смоленский филиал",
+      "url": "https://smolensk.vet-centre.ru/testimonial/smolenskij-filial/",
+      "name": "Павел",
+      "date": "29.07.2019",
+      "stars": 5
+    },
+    {
+      "title": "Большое спасибо филиалу Смоленск!",
+      "url": "https://smolensk.vet-centre.ru/testimonial/bolshoe-spasibo-filialu-smolensk/",
+      "name": "Юлия",
+      "date": "11.06.2019",
+      "stars": 5
+    }
+  ],
+  "gallery": [
+    "/assets/clinic-visit.webp",
+    "/assets/clinic-ultrasound.webp",
+    "/assets/clinic-hospital.webp",
+    "/assets/clinic-reception.webp"
+  ]
+}
