@@ -9,8 +9,17 @@ from urllib.parse import urlencode
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / 'dist'
 DATA = json.loads((ROOT / 'content.json').read_text(encoding='utf-8'))
-STYLE_VERSION = sha256((DIST / 'assets/style.css').read_bytes()).hexdigest()[:12]
-SCRIPT_VERSION = sha256((DIST / 'assets/site.js').read_bytes()).hexdigest()[:12]
+
+def versioned_asset(filename):
+    source = DIST / 'assets' / filename
+    content = source.read_bytes()
+    version = sha256(content).hexdigest()[:12]
+    output = source.with_stem(f'{source.stem}-{version}')
+    output.write_bytes(content)
+    return f'/assets/{output.name}'
+
+STYLE_URL = versioned_asset('style.css')
+SCRIPT_URL = versioned_asset('site.js')
 ORIGINAL = 'https://smolensk.vet-centre.ru'
 BOOK_URL = ORIGINAL + '/contacts/#zapis'
 BRAND = 'Ветеринарный центр доктора Базылевского'
@@ -180,7 +189,7 @@ def layout(title, current, description, content, home=False):
 <meta name="theme-color" content="#f5f9ff">
 <title>{escape(display)}</title><link rel="icon" href="/assets/brand.png">
 <link rel="preload" href="/assets/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v={STYLE_VERSION}"><script src="/assets/site.js?v={SCRIPT_VERSION}" defer></script>
+<link rel="stylesheet" href="{STYLE_URL}"><script src="{SCRIPT_URL}" defer></script>
 </head><body>{header()}
 <main id="main">{content}</main>{footer()}{menu_drawer(current)}{dialog()}
 </body></html>'''
