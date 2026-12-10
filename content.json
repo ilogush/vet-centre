@@ -472,12 +472,12 @@
         "Вопрос-ответ",
         "Сертификаты"
       ],
-      "image": "/assets/team/zaharenkova-tatyana-veterinarnyy-vrach-v3.webp",
+      "image": "/assets/team/zaharenkova-tatyana-veterinarnyy-vrach-v4.webp",
       "portraitLayout": [
-        -1.15,
-        -0.93,
-        1.081,
-        -1.8
+        -1.19,
+        -1.03,
+        1.078,
+        -1.62
       ]
     },
     {
@@ -588,12 +588,12 @@
       "heading": "Сулейманова Юлия Фаритовна",
       "date": "06.10.2025",
       "topics": [],
-      "image": "/assets/team/sulejmanova-yuliya-faritovna-v3.webp",
+      "image": "/assets/team/sulejmanova-yuliya-faritovna-v4.webp",
       "portraitLayout": [
-        -0.66,
-        0.76,
-        1.068,
-        1.02
+        -0.57,
+        0.69,
+        1.063,
+        0.78
       ]
     }
   ],

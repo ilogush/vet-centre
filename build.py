@@ -58,7 +58,6 @@ ICONS = {
     'phone': '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.7 19.7 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.7 19.7 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 2.8a2 2 0 0 1-.5 2.1L7.9 9.9a16 16 0 0 0 6.1 6.2l1.3-1.3a2 2 0 0 1 2.1-.5l2.9.6a2 2 0 0 1 1.7 2Z"/>',
     'calendar': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-12 5 2 2 4-4"/>',
     'search': '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/>',
-    'menu': '<path d="M4 6h16M4 12h16M4 18h16"/>',
     'close': '<path d="m6 6 12 12M6 18 18 6"/>',
     'chevron': '<path d="m9 18 6-6-6-6"/>',
     'down': '<path d="m6 9 6 6 6-6"/>',
@@ -117,17 +116,18 @@ def header():
     {brand(show_location=False)}
     <div class="header__actions">
       <a class="icon-button header-search" href="/search/" aria-label="Поиск по сайту" data-search-open>{icon('search')}</a>
-      <button class="icon-button menu-button" type="button" aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" aria-label="Меню" data-menu-open>{icon('menu')}<span>Меню</span></button>
+      <button class="icon-button menu-button" type="button" aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" aria-label="Меню" data-menu-open><span class="menu-glyph" aria-hidden="true"></span><span class="menu-button__label">Меню</span></button>
     </div>
 </div></header>'''
 
 def menu_drawer(current):
     home_state = ' aria-current="page"' if current == '/' else ''
     return f'''
-<dialog class="menu-drawer" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-drawer__inner">
+<dialog class="menu-drawer" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-drawer__inner" data-dialog-backdrop>
   <div class="menu-drawer__top">
-    <h2 id="site-menu-title">Меню</h2>
-    <button class="icon-button dialog__close" type="button" aria-label="Закрыть меню" autofocus>{icon('close')}</button>
+    <h2 id="site-menu-title" class="sr-only">Меню</h2>
+    {brand(show_location=False)}
+    <button class="icon-button dialog__close menu-close" type="button" aria-label="Закрыть меню" autofocus><span class="menu-glyph" aria-hidden="true"></span></button>
   </div>
   <nav class="menu-drawer__links" aria-label="Разделы меню"><a href="/"{home_state}>Главная</a>{nav(current, SECTIONS)}</nav>
   <div class="menu-drawer__actions">{book()}</div>
@@ -214,7 +214,7 @@ def picture(src, alt='', cls='', lazy=True, style=''):
 def record_image(item):
     return item.get('image') or item.get('imageUrl', '').replace('/ ', '/%20')
 
-def portrait(item, alt='', lazy=True):
+def portrait(item):
     position = item.get('portraitLayout')
     style = ''
     if position:
@@ -222,7 +222,7 @@ def portrait(item, alt='', lazy=True):
         style = f'--portrait-x:{x:g}%;--portrait-y:{y:g}%;--portrait-scale:{scale:g}'
         if rotation:
             style += f';--portrait-roll:{rotation[0]:g}deg'
-    return picture(record_image(item), alt, 'portrait', lazy, style)
+    return picture(record_image(item), cls='portrait', style=style)
 
 def cover_image(item):
     source = item.get('source', item['url'])
@@ -256,10 +256,10 @@ def service_card(title, href, glyph, description=''):
 def doctor_card(item):
     branch = BRANCHES[item['branch']][0] if item['branch'] in BRANCHES else ''
     labels = f'<small class="doctor-branch">{branch}</small>' if branch else ''
-    return f'''<a class="doctor-card" href="{item['url']}" data-match="{escape(branch)}">
+    return f'''<article class="doctor-card" data-match="{escape(branch)}">
         <div class="doctor-card__image">{portrait(item)}</div>
         <div class="doctor-card__body">{labels}<h3>{escape(item['title'])}</h3><p>{escape(item['role'])}</p></div>
-    </a>'''
+    </article>'''
 
 def post_card(item):
     date = f'<time>{escape(item["date"])}</time>' if item.get('date') else ''
@@ -396,18 +396,9 @@ for key, group in by_category.items():
 
 team_path = '/team/'
 team_content = f'''{intro('Ветеринарные врачи', 'Выберите врача по специализации или филиалу.', label='Врачи')}
-<div class="wrap page-body" data-filter-scope>{filter_field('Фамилия, специальность или филиал', 'Найти врача')}
+<div class="wrap page-body" data-filter-scope="team">{filter_field('Фамилия, специальность или филиал', 'Найти врача')}
 <div class="people-grid">{''.join(doctor_card(item) for item in team)}</div></div>'''
 write(team_path, layout('Ветеринарные врачи', team_path, 'Ветеринарные врачи Смоленска и Новосельцев.', team_content))
-for person in team:
-    branch = BRANCHES.get(person['branch'])
-    location = f'<p>{icon("pin")} Филиал «{branch[0]}»</p>' if branch else ''
-    person_role = person['role']
-    content = f'''{intro(person['title'], person_role, team_path)}
-    <div class="wrap page-body"><div class="profile-grid"><div class="profile-image">{portrait(person, person['title'], lazy=False)}</div>
-    <div class="prose"><h2>О специалисте</h2><p>{escape(person_role)}</p>{location}
-    <div class="inline-actions">{book()}{button('Полная биография врача', ORIGINAL + person['url'], 'secondary')}</div></div></div></div>'''
-    write(person['url'], layout(person['title'], person['url'], person_role, content))
 
 price_path = '/price/'
 price_groups = []
@@ -491,7 +482,8 @@ write(search_path, layout('Поиск', search_path, 'Поиск по услуг
 search_index = [{'title': title, 'url': url, 'kind': 'Раздел'} for url, title in SECTIONS.items()]
 for records, kind in [(services, 'Услуга'), (team, 'Врач'), (stock, 'Новости и акции'), (news, 'Статья')]:
     for record in records:
-        search_index.append({'title': record['title'], 'url': record['url'], 'kind': kind, 'keywords': record.get('role', '')})
+        url = f"{team_path}?{urlencode({'doctor': record['title']})}" if kind == 'Врач' else record['url']
+        search_index.append({'title': record['title'], 'url': url, 'kind': kind, 'keywords': record.get('role', '')})
 (DIST / 'assets' / 'search.json').write_text(json.dumps(search_index, ensure_ascii=False), encoding='utf-8')
 
 missing = f'''{intro('Страница не найдена', 'Воспользуйтесь поиском или вернитесь на главную.')}
