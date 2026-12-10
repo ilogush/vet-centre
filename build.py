@@ -62,7 +62,7 @@ ICONS = {
     'down': '<path d="m6 9 6 6 6-6"/>',
     'mouse': '<rect x="6" y="2.5" width="12" height="19" rx="6"/><path d="M12 6v3"/>',
     'stethoscope': '<path d="M5 3H3v6a5 5 0 0 0 10 0V3h-2m-3 11v2a5 5 0 0 0 10 0v-2"/><circle cx="18" cy="11" r="3"/>',
-    'syringe': '<path d="m18 2 4 4M17 7l3 3M3 21l4-4m2-3-2-2L16 3l5 5-9 9-2-2-2 2-2-2 2-2m4-4 2 2"/>',
+    'syringe': '<g transform="rotate(-45 12 12)"><path d="M2 12h5m9 0h5m0-3.7v7.4"/><rect x="7" y="8.8" width="9" height="6.4" rx="1"/><path d="M10 9v2.2M13 9v2.2"/></g>',
     'chip': '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M10 3v3m4-3v3m-4 12v3m4-3v3M3 10h3m-3 4h3m12-4h3m-3 4h3"/>',
     'paw': '<ellipse cx="5" cy="10" rx="2" ry="2.6" transform="rotate(-28 5 10)"/><ellipse cx="9.5" cy="6" rx="2" ry="2.7" transform="rotate(-12 9.5 6)"/><ellipse cx="14.5" cy="6" rx="2" ry="2.7" transform="rotate(12 14.5 6)"/><ellipse cx="19" cy="10" rx="2" ry="2.6" transform="rotate(28 19 10)"/><path d="M12 13c2.2 0 2.7 2.2 4.8 3.4 2.8 1.6 1.4 5.1-1.6 4.6-1.3-.2-2.1-.8-3.2-.8s-1.9.6-3.2.8c-3 .5-4.4-3-1.6-4.6C9.3 15.2 9.8 13 12 13Z"/>',
     'heart': '<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/>',
@@ -188,8 +188,10 @@ def portrait(item, alt='', lazy=True):
     position = item.get('portraitLayout')
     style = ''
     if position:
-        x, y, scale = position
+        x, y, scale, *rotation = position
         style = f'--portrait-x:{x:g}%;--portrait-y:{y:g}%;--portrait-scale:{scale:g}'
+        if rotation:
+            style += f';--portrait-roll:{rotation[0]:g}deg'
     return picture(record_image(item), alt, 'portrait', lazy, style)
 
 def cover_image(item):
@@ -214,8 +216,12 @@ def cover_image(item):
     asset = f'/assets/covers/{theme}.webp'
     return asset if (DIST / asset.lstrip('/')).exists() else record_image(item)
 
+def service_icon(glyph):
+    variant = ' service-icon--vaccination' if glyph == 'syringe' else ''
+    return f'<span class="service-icon{variant}">{icon(glyph)}</span>'
+
 def service_card(title, href, glyph, description=''):
-    return f'<a class="service-card" href="{href}"><span class="service-icon">{icon(glyph)}</span><span><strong>{escape(title)}</strong>{f"<small>{escape(description)}</small>" if description else ""}</span><span class="service-chevron">{icon("chevron")}</span></a>'
+    return f'<a class="service-card" href="{href}">{service_icon(glyph)}<span><strong>{escape(title)}</strong>{f"<small>{escape(description)}</small>" if description else ""}</span><span class="service-chevron">{icon("chevron")}</span></a>'
 
 def doctor_card(item):
     branch = BRANCHES[item['branch']][0] if item['branch'] in BRANCHES else ''
@@ -352,7 +358,7 @@ for key, group in by_category.items():
         specific = f'<section class="directory-group"><h2>Услуги направления</h2><div class="service-grid">{related}</div></section>' if related else ''
         body = f'''{intro(title, '', services_path, item['title'])}
          <div class="wrap page-body"><div class="detail-grid">
-          <div class="prose"><span class="service-icon">{icon(glyph)}</span><h2>{escape(label)}</h2>
+          <div class="prose">{service_icon(glyph)}<h2>{escape(label)}</h2>
           <p>{escape(summary)}</p>{button('Подробности на сайте клиники', ORIGINAL + item['url'], 'secondary')}</div>
           <aside class="detail-aside"><h2>Запись и цены</h2>{book()}{button('Посмотреть прайс', '/price/', 'secondary')}</aside>
          </div>{specific}</div>'''

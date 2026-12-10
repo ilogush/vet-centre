@@ -100,7 +100,9 @@ h3{font-size:1.24rem}
 .service-card{display:flex;align-items:center;gap:15px;padding:19px 15px;min-height:113px;background:white;border:1px solid var(--line);border-radius:17px;transition:background .16s,border .16s,transform .16s}
 .service-card:hover{background:#f5f9ff;border-color:#a9c8ed;transform:translateY(-2px)}
 .service-icon{display:grid;place-items:center;flex-shrink:0;width:49px;height:49px;border-radius:13px;background:var(--soft);color:var(--brand)}
-.service-icon .icon{width:24px;height:24px}
+.service-icon .icon{width:var(--service-glyph-size,24px);height:var(--service-glyph-size,24px)}
+.service-icon--vaccination{--service-glyph-size:31px;background:#e4efff;color:#084a9f}
+.service-icon--vaccination .icon{stroke-width:1.9}
 .service-card strong,.service-card small{display:block}
 .service-card strong{font-size:1.06rem;font-weight:680;line-height:1.22;letter-spacing:-.022em}
 .service-card small{font-size:.91rem;line-height:1.4;color:var(--muted);margin-top:5px}
@@ -115,7 +117,7 @@ h3{font-size:1.24rem}
 .doctor-card:hover,.post-card>a:hover{border-color:#9fbde5;transform:translateY(-2px)}
 .doctor-card__image{aspect-ratio:1;background:#e8ebef;overflow:hidden}
 .doctor-card__image img{width:100%;height:100%;object-fit:cover;object-position:center}
-.portrait{transform:translate(var(--portrait-x,0%),var(--portrait-y,0%)) scale(var(--portrait-scale,1))}
+.portrait{transform:translate(var(--portrait-x,0%),var(--portrait-y,0%)) rotate(var(--portrait-roll,0deg)) scale(var(--portrait-scale,1))}
 .doctor-card__body,.post-card__body{padding:19px 19px 21px}
 .doctor-card__body p{color:var(--muted);margin-top:8px;font-size:.95rem}
 .doctor-branch,.post-card time{display:block;margin-bottom:8px;color:var(--brand-dark);font-size:.825rem;font-weight:600}
@@ -271,7 +273,7 @@ h3{font-size:1.24rem}
   .service-card strong{font-size:.94rem}
   .service-card small{font-size:.83rem;line-height:1.33}
   .service-card .service-icon{width:37px;height:37px;border-radius:10px}
-  .service-card .service-icon .icon{width:20px;height:20px}
+  .service-card .service-icon .icon{width:var(--service-glyph-size,20px);height:var(--service-glyph-size,20px)}
   .service-card .service-chevron{display:none}
   .service-card>span:nth-child(2){width:100%}
   .about-feature,.detail-grid,.profile-grid,.branch-grid{grid-template-columns:1fr}
