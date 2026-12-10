@@ -1,53 +1,58 @@
 'use strict';
 
-const menuButton = document.querySelector('.menu-button');
-const mobileMenu = document.querySelector('.mobile-nav');
-
-function setMenu(open) {
-  mobileMenu.hidden = !open;
-  menuButton.setAttribute('aria-expanded', String(open));
-  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
-}
-
-menuButton.addEventListener('click', () => setMenu(mobileMenu.hidden));
-mobileMenu.addEventListener('click', event => {
-  if (event.target.closest('a')) setMenu(false);
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !mobileMenu.hidden) {
-    setMenu(false);
-    menuButton.focus();
-  }
-});
-matchMedia('(min-width: 1121px)').addEventListener('change', event => {
-  if (event.matches) setMenu(false);
-});
-
 function configureDialog(id, opener) {
   const dialog = document.querySelector(id);
   let trigger;
 
-  for (const link of document.querySelectorAll(opener)) {
-    link.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+  for (const control of document.querySelectorAll(opener)) {
+    control.addEventListener('click', event => {
+      const modified = event.ctrlKey || event.metaKey || event.shiftKey || event.altKey;
+      if ((control.matches('a') && modified) || !dialog.showModal) return;
       event.preventDefault();
-      trigger = link;
+      const parentDialog = control.closest('dialog[open]');
+      trigger = parentDialog
+        ? document.querySelector(`[aria-controls="${parentDialog.id}"]`)
+        : control;
+      parentDialog?.close();
       dialog.showModal();
-      dialog.querySelector('input')?.focus();
+      if (control.hasAttribute('aria-expanded')) control.setAttribute('aria-expanded', 'true');
     });
   }
 
   dialog.querySelector('.dialog__close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
-    if (event.target === dialog) dialog.close();
+    if (event.target !== dialog) return;
+    const bounds = dialog.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX >= bounds.right ||
+        event.clientY < bounds.top || event.clientY >= bounds.bottom) dialog.close();
   });
   dialog.addEventListener('close', () => {
-    if (trigger?.getClientRects().length) trigger.focus();
+    if (trigger?.getAttribute('aria-controls') === dialog.id) trigger.setAttribute('aria-expanded', 'false');
+    if (!document.querySelector('dialog[open]') && trigger?.getClientRects().length) {
+      trigger.focus({ preventScroll: true });
+    }
   });
 }
 
+configureDialog('#site-menu', '[data-menu-open]');
 configureDialog('#booking', '[data-book]');
 configureDialog('#search-dialog', '[data-search-open]');
+configureDialog('#max-dialog', '[data-max-open]');
+
+const copyPhone = document.querySelector('[data-copy-phone]');
+copyPhone.addEventListener('click', async () => {
+  const dialog = copyPhone.closest('dialog');
+  const status = dialog.querySelector('.copy-status');
+  try {
+    await navigator.clipboard.writeText(copyPhone.dataset.copyPhone);
+    status.textContent = 'Номер скопирован';
+  } catch {
+    const phone = dialog.querySelector('input');
+    phone.focus();
+    phone.select();
+    status.textContent = 'Номер выделен. Скопируйте его.';
+  }
+});
 
 const normalize = value => value.trim().toLocaleLowerCase('ru').replaceAll('ё', 'е');
 const termsOf = value => normalize(value).split(/\s+/).filter(Boolean);

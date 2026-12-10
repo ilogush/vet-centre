@@ -1,4 +1,5 @@
 """Build the static redesign from the reviewed clinic content snapshot."""
+from hashlib import sha256
 from html import escape
 import json
 from pathlib import Path
@@ -8,6 +9,8 @@ from urllib.parse import urlencode
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / 'dist'
 DATA = json.loads((ROOT / 'content.json').read_text(encoding='utf-8'))
+STYLE_VERSION = sha256((DIST / 'assets/style.css').read_bytes()).hexdigest()[:12]
+SCRIPT_VERSION = sha256((DIST / 'assets/site.js').read_bytes()).hexdigest()[:12]
 ORIGINAL = 'https://smolensk.vet-centre.ru'
 BOOK_URL = ORIGINAL + '/contacts/#zapis'
 BRAND = 'Ветеринарный центр доктора Базылевского'
@@ -16,7 +19,6 @@ SECTIONS = {
     '/about-us/': 'О центре', '/stock/': 'Новости и акции',
     '/news/': 'Полезно знать', '/otzyvy/': 'Отзывы', '/contacts/': 'Контакты',
 }
-PRIMARY = ('/services/', '/price/', '/team/', '/about-us/', '/stock/', '/contacts/')
 BRANCHES = {
     'smolensk': ('Смоленск', 'ул. 25 Сентября, 30В', 'Круглосуточно', '+7 (920) 300-04-00', '+79203000400'),
     'novoseltsy': ('Новосельцы', 'ул. Юбилейная, 16', 'Ежедневно, 10:00–19:00', '+7 (920) 301-22-00', '+79203012200'),
@@ -88,8 +90,9 @@ def button(label, href, style='primary', glyph='', extra=''):
 def book(style='primary', label='Записаться на приём'):
     return button(label, BOOK_URL, style, 'calendar', 'data-book')
 
-def brand():
-    return f'<a class="brand" href="/"><img src="/assets/brand.png" width="52" height="52" alt=""><span><strong>Ветцентр Базылевского</strong><small>Смоленск и Новосельцы</small></span></a>'
+def brand(show_location=True):
+    location = '<small>Смоленск и Новосельцы</small>' if show_location else ''
+    return f'<a class="brand" href="/"><img src="/assets/brand.png" width="52" height="52" alt=""><span><strong>Ветцентр Базылевского</strong>{location}</span></a>'
 
 def nav(current, urls):
     def link(url):
@@ -98,25 +101,38 @@ def nav(current, urls):
         return f'<a href="{url}"{state}>{SECTIONS[url]}</a>'
     return ''.join(link(url) for url in urls)
 
-def header(current):
+def messenger_links():
+    phone = BRANCHES['smolensk'][4]
+    return f'''
+    <div class="messenger-links" role="group" aria-label="Мессенджеры">
+      <a class="icon-button messenger-link messenger-link--max" href="https://web.max.ru/" aria-label="MAX" title="MAX" aria-haspopup="dialog" data-max-open><img src="/assets/messengers/max.svg" width="22" height="22" alt=""></a>
+      <a class="icon-button messenger-link messenger-link--whatsapp" href="https://wa.me/{phone.lstrip('+')}" aria-label="WhatsApp" title="WhatsApp" target="_blank" rel="noopener"><span class="messenger-mark" aria-hidden="true"></span></a>
+      <a class="icon-button messenger-link messenger-link--telegram" href="https://t.me/{phone}" aria-label="Telegram" title="Telegram" target="_blank" rel="noopener"><span class="messenger-mark" aria-hidden="true"></span></a>
+    </div>'''
+
+def header():
     return f'''
 <a class="skip" href="#main">Перейти к содержанию</a>
-<div class="utility"><div class="wrap utility__inner">
-    <a href="/contacts/">{icon('pin')} Смоленск и Новосельцы</a>
-    <a class="utility__urgent" href="tel:+79203000400">{icon('clock')} Смоленск · круглосуточно</a>
-    <a class="utility__phone" href="tel:+79203000400">{icon('phone')} +7 (920) 300-04-00</a>
-</div></div>
 <header class="header"><div class="wrap header__inner">
-    {brand()}
-    <nav class="desktop-nav" aria-label="Основное меню">{nav(current, PRIMARY)}</nav>
+    {brand(show_location=False)}
     <div class="header__actions">
       <a class="icon-button header-search" href="/search/" aria-label="Поиск по сайту" data-search-open>{icon('search')}</a>
-      <div class="header-book">{book(label='Записаться')}</div>
-      <button class="icon-button menu-button" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Открыть меню">{icon('menu')}</button>
+      <button class="icon-button menu-button" type="button" aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" aria-label="Меню" data-menu-open>{icon('menu')}<span>Меню</span></button>
     </div>
+</div></header>'''
+
+def menu_drawer(current):
+    home_state = ' aria-current="page"' if current == '/' else ''
+    return f'''
+<dialog class="menu-drawer" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-drawer__inner">
+  <div class="menu-drawer__top">
+    <h2 id="site-menu-title">Меню</h2>
+    <button class="icon-button dialog__close" type="button" aria-label="Закрыть меню" autofocus>{icon('close')}</button>
+  </div>
+  <nav class="menu-drawer__links" aria-label="Разделы меню"><a href="/"{home_state}>Главная</a>{nav(current, SECTIONS)}</nav>
+  <div class="menu-drawer__actions">{book()}</div>
 </div>
-<nav class="mobile-nav" id="mobile-nav" aria-label="Меню сайта" hidden>{nav(current, SECTIONS)}<div>{book()}</div></nav>
-</header>'''
+</dialog>'''
 
 def footer():
     return f'''
@@ -124,10 +140,11 @@ def footer():
     <div>{brand()}<p>Ветеринарная помощь в Смоленске и Новосельцах.</p></div>
     <nav aria-label="Разделы сайта">{nav('', ('/services/', '/price/', '/team/', '/about-us/'))}</nav>
     <nav aria-label="Информация">{nav('', ('/stock/', '/news/', '/otzyvy/', '/contacts/'))}</nav>
-    <div class="footer__contacts"><a href="tel:+79203000400"><small>Смоленск · круглосуточно</small><strong>+7 (920) 300-04-00</strong></a><a href="tel:+79203012200"><small>Новосельцы · 10:00–19:00</small><strong>+7 (920) 301-22-00</strong></a></div>
+    <div class="footer__contacts"><a href="tel:+79203000400"><small>Смоленск · круглосуточно</small><strong>+7 (920) 300-04-00</strong></a><a href="tel:+79203012200"><small>Новосельцы · 10:00–19:00</small><strong>+7 (920) 301-22-00</strong></a>{messenger_links()}</div>
 </div><div class="wrap footer__legal"><span>© 2026, ООО «ВетЭксперт»</span><a href="{ORIGINAL}/policy/">Политика конфиденциальности</a><a href="{ORIGINAL}/agreement/">Пользовательское соглашение</a></div></footer>'''
 
 def dialog():
+    _, _, _, display_phone, phone = BRANCHES['smolensk']
     return f'''
 <dialog id="booking" class="dialog" aria-labelledby="booking-title"><div class="dialog__body">
   <button class="icon-button dialog__close" type="button" aria-label="Закрыть">{icon('close')}</button>
@@ -137,8 +154,21 @@ def dialog():
 </div></dialog>
 <dialog id="search-dialog" class="dialog" aria-labelledby="search-title"><div class="dialog__body">
   <button class="icon-button dialog__close" type="button" aria-label="Закрыть">{icon('close')}</button>
-  <h2 id="search-title">Поиск по сайту</h2><label class="search-field">{icon('search')}<span class="sr-only">Поисковый запрос</span><input type="search" placeholder="Услуга, врач или раздел" data-site-search></label>
+  <h2 id="search-title">Поиск по сайту</h2><label class="search-field">{icon('search')}<span class="sr-only">Поисковый запрос</span><input type="search" placeholder="Услуга, врач или раздел" data-site-search autofocus></label>
   <div class="search-results" aria-live="polite"></div>
+</div></dialog>
+<dialog id="max-dialog" class="dialog" aria-labelledby="max-title"><div class="dialog__body">
+  <button class="icon-button dialog__close" type="button" aria-label="Закрыть">{icon('close')}</button>
+  <h2 id="max-title">Найти клинику в MAX</h2><p>Вставьте номер филиала в поиск MAX и выберите «Найти по номеру».</p>
+  <div class="messenger-phone">
+    <input aria-label="Номер клиники" type="tel" value="{display_phone}" readonly>
+    <button class="button button--secondary" type="button" data-copy-phone="{phone}">Скопировать номер</button>
+  </div>
+  <div class="copy-status" role="status"></div>
+  <div class="inline-actions">
+    {button('Открыть MAX', 'https://web.max.ru/', extra='target="_blank" rel="noopener"')}
+    {button('Позвонить в клинику', f'tel:{phone}', 'secondary', 'phone')}
+  </div>
 </div></dialog>'''
 
 def layout(title, current, description, content, home=False):
@@ -150,9 +180,9 @@ def layout(title, current, description, content, home=False):
 <meta name="theme-color" content="#f5f9ff">
 <title>{escape(display)}</title><link rel="icon" href="/assets/brand.png">
 <link rel="preload" href="/assets/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css"><script src="/assets/site.js" defer></script>
-</head><body>{header(current)}
-<main id="main">{content}</main>{footer()}{dialog()}
+<link rel="stylesheet" href="/assets/style.css?v={STYLE_VERSION}"><script src="/assets/site.js?v={SCRIPT_VERSION}" defer></script>
+</head><body>{header()}
+<main id="main">{content}</main>{footer()}{menu_drawer(current)}{dialog()}
 </body></html>'''
 
 def write(url, content):
