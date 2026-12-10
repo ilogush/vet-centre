@@ -97,8 +97,8 @@ h3{font-size:1.24rem}
 .section-head p{margin-top:8px;color:var(--muted)}
 .section-head .button{flex-shrink:0}
 .service-grid,.people-grid,.post-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.service-card{display:flex;align-items:center;gap:15px;padding:19px 15px;min-height:113px;background:white;border:1px solid var(--line);border-radius:17px;transition:background .16s,border .16s,transform .16s}
-.service-card:hover{background:#f5f9ff;border-color:#a9c8ed;transform:translateY(-2px)}
+.service-card{display:flex;align-items:center;gap:15px;padding:19px 15px;min-height:113px;background:white;border:1px solid var(--line);border-radius:17px;transition:background .16s,border-color .16s}
+.service-card:hover{background:#f5f9ff;border-color:#a9c8ed}
 .service-icon{display:grid;place-items:center;flex-shrink:0;width:49px;height:49px;border-radius:13px;background:var(--soft);color:var(--brand)}
 .service-icon .icon{width:var(--service-glyph-size,24px);height:var(--service-glyph-size,24px)}
 .service-icon--vaccination{--service-glyph-size:31px;background:#e4efff;color:#084a9f}
@@ -113,8 +113,9 @@ h3{font-size:1.24rem}
 .about-feature__image img{height:100%;width:100%;object-fit:cover;object-position:50% 45%}
 .about-feature__copy h2{margin-top:11px}
 .about-feature__copy>p:not(.eyebrow){margin:19px 0 24px;color:var(--muted);line-height:1.67}
-.doctor-card,.post-card>a{display:flex;flex-direction:column;height:100%;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white;transition:border .16s,transform .16s}
-.doctor-card:hover,.post-card>a:hover{border-color:#9fbde5;transform:translateY(-2px)}
+.doctor-card,.post-card>a{display:flex;flex-direction:column;height:100%;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white}
+.post-card>a{transition:border-color .16s}
+.post-card>a:hover{border-color:#9fbde5}
 .doctor-card__image{aspect-ratio:1;background:#e8ebef;overflow:hidden}
 .doctor-card__image img{width:100%;height:100%;object-fit:cover;object-position:center}
 .portrait{transform:translate(var(--portrait-x,0%),var(--portrait-y,0%)) rotate(var(--portrait-roll,0deg)) scale(var(--portrait-scale,1))}
@@ -181,10 +182,7 @@ h3{font-size:1.24rem}
 .price-row strong{text-align:right;font-variant-numeric:tabular-nums}
 .price-note{padding:11px 18px;background:var(--wash);color:var(--muted);font-size:.9rem}
 .source-note{margin-top:18px}
-.detail-grid,.profile-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,370px);gap:clamp(22px,5vw,72px);align-items:start}
-.profile-grid{grid-template-columns:minmax(0,430px) minmax(0,1fr);align-items:center}
-.profile-image{border-radius:var(--radius);overflow:hidden;background:var(--wash)}
-.profile-image img{width:100%}
+.detail-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,370px);gap:clamp(22px,5vw,72px);align-items:start}
 .prose .service-icon{margin-bottom:17px}
 .prose p{color:var(--muted);margin-block:14px 18px}
 .detail-aside,.callout{background:var(--wash);border:1px solid var(--line);padding:25px;border-radius:18px}
@@ -276,7 +274,7 @@ h3{font-size:1.24rem}
   .service-card .service-icon .icon{width:var(--service-glyph-size,20px);height:var(--service-glyph-size,20px)}
   .service-card .service-chevron{display:none}
   .service-card>span:nth-child(2){width:100%}
-  .about-feature,.detail-grid,.profile-grid,.branch-grid{grid-template-columns:1fr}
+  .about-feature,.detail-grid,.branch-grid{grid-template-columns:1fr}
   .about-feature__copy h2{margin-top:7px}
   .doctor-card__body,.post-card__body{padding:10px}
   .doctor-card h3,.post-card h3{font-size:1rem;text-wrap:pretty}
